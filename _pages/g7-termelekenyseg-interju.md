@@ -34,8 +34,8 @@ Mi történt Spanyolországban az euró után? Leesett a kamat, és az olcsó hi
 
 ## 2. Mit hoznak a vállalati támogatások
 
-**★ Barabás, Dániel, and Gábor Békés (2026): "What Do EU Grants Do to Firms? Larger, Not More Productive."** Összefoglaló egy készülő tanulmányról, 2026. november 20. [PDF (angolul)](/assets/pdf/barabas-bekes-eu-grants-summary-en-v0.2-2026-11-20.pdf)
-Mit ért el az uniós támogatás a közepes méretű feldolgozóipari cégeknél? Három évvel a támogatás után a nyertesek gépállománya 49, árbevétele 26, létszáma 22 százalékkal nagyobb, mint a hasonló, nem nyertes cégeké, a termelékenységük viszont 5 százalékkal alacsonyabb. Az először nyerők 41 százaléka három éven belül újra nyer, a hasonló cégeknek csak 13 százaléka. **Előzetes eredmények**: a tanulmány munkaváltozat, és a számok még változhatnak. Decemberben a [Magyar Közgazdaságtudományi Egyesület konferenciáján](https://www.mktudegy.hu/tema/konferencia/) mutatjuk be.
+**★ Barabás, Dániel, and Gábor Békés (2026): "What Do EU Grants Do to Firms? Larger, Not More Productive."** Összefoglaló egy készülő tanulmányról, v0.3, 2026. november 30. [PDF (angolul)](/assets/pdf/barabas-bekes-eu-grants-summary-en-v0.3-2026-11-30.pdf) · [Szakpolitikai oldal](/policy/#eu-grants)
+Mit ért el az uniós támogatás a közepes méretű feldolgozóipari cégeknél? Három évvel a támogatás után a nyertesek gépállománya 49, árbevétele 26, létszáma 22 százalékkal nagyobb, mint a hasonló, nem nyertes cégeké. A termelékenységük nem nő: az összehasonlítástól függően változatlan vagy alacsonyabb (a fő becslés szerint 5 százalékkal). Az először nyerők 41 százaléka három éven belül újra nyer, a hasonló cégeknek csak 13 százaléka. **Előzetes eredmények**: a tanulmány munkaváltozat, és a számok még változhatnak. Decemberben a [Magyar Közgazdaságtudományi Egyesület konferenciáján](https://www.mktudegy.hu/tema/konferencia/) mutatjuk be.
 
 **European Commission: State Aid Scoreboard.** [Link](https://competition-policy.ec.europa.eu/state-aid/scoreboard_en)
 Mennyit költünk támogatásra a szomszédokhoz képest? 2016 és 2024 között Magyarországon az állami támogatás évente a GDP 2,4 százaléka volt; Csehország, Lengyelország, Szlovákia, Románia és Horvátország átlagában 1,4 százalék. A válságintézkedések nélkül 1,7 és 1,0 százalék. Az országok közti összevetés nehéz, ezért ezt csak nagyságrendnek veszem.
@@ -93,6 +93,7 @@ Mi a terv? A hiány a 2026-os 7,5 százalékról 2027-ben 4,9, 2030-ra 2,8 száz
 
 **A Wekerle Plusz lakásszerzési kölcsön szabályai:** 298/2026. (X. 27.) Korm. rendelet. [Link](https://njt.jog.gov.hu/jogszabaly/2026-298-20-22)
 Miért drágul a kamattámogatás, ha nőnek a hozamok? Az állam az ötéves állampapírhozam plusz 0,5 százalékpont és az ügyfél kamata közötti különbséget fizeti. A Babaváró kamattámogatása is ehhez a hozamhoz van kötve.
+Egy példa a rendelet szabályaival: 50 millió forintos új lakás, 10 százalék önerő, 45 millió forint hitel 25 évre. A vevő legfeljebb 3 százalékot fizet, havonta kb. 213 ezer forintot. A bank kamata az ötéves hozam plusz 0,5 százalékpont, ma kb. 6 százalék. A különbséget az állam fizeti: a futamidő alatt nominálisan kb. 19 millió, mai áron kb. 12 millió forintot. Ha a hozam 2 százalékponttal magasabb, és ott is marad, az állam költsége nominálisan kb. 31 millió, mai áron kb. 20 millió forint. Egyetlen lakáson a különbség nominálisan kb. 12–13 millió, mai áron kb. 7–8 millió forint. (Saját számítás: havi törlesztés, a bank a megengedett legmagasabb kamatot kéri; mai ár: évi 5,5 százalékkal diszkontálva, a különbségnél 5,5–7,5 százalékkal.)
 
 ---
 
