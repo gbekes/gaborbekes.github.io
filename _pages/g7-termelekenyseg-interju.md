@@ -108,6 +108,9 @@ Egyetemi közgazdászok tanácsadó testülete a miniszterelnök mellett, saját
 **Tillväxtanalys (Svédország).** [Link](https://www.tillvaxtanalys.se/en-GB/1.html)
 A svéd növekedéspolitikai elemző hivatal. Többek közt a vállalati támogatások rendszerét értékeli.
 
+**Conseil National de la Productivité / Nationale Raad voor de Productiviteit (Belgium).** [Link](https://www.cnp-nrp.belgium.be/home.php?lang=fr)
+A belga termelékenységi tanács, 2019 óta működik. Tagjai a nemzeti bank, a tervhivatal, a Központi Gazdasági Tanács és a három régió által delegált szakértők. Évente nyilvános jelentést ad ki a termelékenységről és a versenyképességről; egyik legutóbbi tanulmánya a menedzsment minőségéről szól.
+
 **Centre for Economic Performance, LSE: Brexit analyses.** [Link](https://cep.lse.ac.uk/_new/publications/brexit-analyses/)
 Egyetemi kutatók elemzései a brexit gazdasági hatásairól, 2016-tól. Jó példa arra, hogy egy nagy szakpolitikai kérdésre nyilvános, független elemzések készülnek.
 
