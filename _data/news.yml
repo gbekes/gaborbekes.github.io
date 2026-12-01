@@ -2,6 +2,10 @@
 # Add new items at the TOP. The home page shows the first 5.
 # Fields: date (shown as-is), tag (Paper / Media / Talk / Course / Policy), text (markdown links OK)
 
+- date: "Dec 2026"
+  tag: "Media"
+  text: "G7 interview (in Hungarian) on productivity, firm subsidies and the euro: [*Amíg a régióban multikat, itthon pályázógépeket termelt ki a gazdaságpolitika*](https://telex.hu/g7/kozelet/2026/12/01/bekes-gabor-interju-termelekenyseg-cegek-multi-tamogatas-euro). [Background and sources](/g7-termelekenyseg-interju/)."
+
 - date: "Nov 2026"
   tag: "Policy"
   text: "Policy note *Where will growth come from? Reallocation, the missing factor in Hungary* updated to v0.9, with one-page summaries in English and Hungarian ([policy page](/policy/#reallocation)). The note was used in the Ministry of Finance's [Medium-term economic policy and budget programme 2027–2030](https://cdn.kormany.hu/uploads/sheets/b/b3/b31/b31fd48435a916b37a79c8c2b211363.pdf)."

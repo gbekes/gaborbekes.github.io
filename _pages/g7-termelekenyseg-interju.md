@@ -6,8 +6,7 @@ author_profile: true
 permalink: /g7-termelekenyseg-interju/
 ---
 
-<!-- Megjelenés után: "G7-nek adott interjúban" -> link a cikkre. -->
-A G7-nek adott interjúban (Stubnya Bence, 2026. november) a termelékenységről, a vállalati támogatásokról és az euróról beszélgettünk. A kiindulópont az volt, hogy a Pénzügyminisztérium [középtávú gazdaságpolitikai és költségvetési programja](https://cdn.kormany.hu/uploads/sheets/b/b3/b31/b31fd48435a916b37a79c8c2b211363.pdf) (2027–2030) kétszer is hivatkozza a reallokációról írt jegyzetemet (8. és 19. oldal).
+A [G7-nek adott interjúban](https://telex.hu/g7/kozelet/2026/12/01/bekes-gabor-interju-termelekenyseg-cegek-multi-tamogatas-euro) („Amíg a régióban multikat, itthon pályázógépeket termelt ki a gazdaságpolitika”, Stubnya Bence, 2026. december 1.) a termelékenységről, a vállalati támogatásokról és az euróról beszélgettünk. A kiindulópont az volt, hogy a Pénzügyminisztérium [középtávú gazdaságpolitikai és költségvetési programja](https://cdn.kormany.hu/uploads/sheets/b/b3/b31/b31fd48435a916b37a79c8c2b211363.pdf) (2027–2030) kétszer is hivatkozza a reallokációról írt jegyzetemet (8. és 19. oldal).
 
 Az alábbiakban összegyűjtöttem az interjúban szóba került kutatásokat és adatokat. Mindegyiknél megadom a pontos hivatkozást, egy linket, és néhány mondatot arról, mi a kérdés és mi a válasz. A **★** a saját, szerzőtársaimmal közös munkáimat jelöli.
 
