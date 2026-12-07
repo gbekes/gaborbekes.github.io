@@ -21,6 +21,16 @@ permalink: /
   <h2>Featured</h2>
   <div class="quiet-grid">
     <div class="quiet-card">
+      <h3><a href="https://telex.hu/g7/kozelet/2026/12/01/bekes-gabor-interju-termelekenyseg-cegek-multi-tamogatas-euro" target="_blank" rel="noopener">Amíg a régióban multikat, itthon pályázógépeket termelt ki a gazdaságpolitika</a></h3>
+      <p>G7 interview, December 2026 (in Hungarian): productivity, firm subsidies and the euro. A background page lists the research and data behind each point.</p>
+      <a href="https://telex.hu/g7/kozelet/2026/12/01/bekes-gabor-interju-termelekenyseg-cegek-multi-tamogatas-euro" class="quiet-link" target="_blank" rel="noopener">Read on G7 &rarr;</a> &middot; <a href="/g7-termelekenyseg-interju/" class="quiet-link">Background &rarr;</a>
+    </div>
+    <div class="quiet-card">
+      <h3><a href="https://matyas-molnar.github.io/files/paris_exhibition.pdf" target="_blank" rel="noopener">What Happens in Paris, Does Not Stay in Paris</a></h3>
+      <p>Revise and resubmit at the Journal of International Economics (with Mátyás Molnár and Claudia Steinwender). Hungarian firms at the 1900 Paris World Exhibition: taking part raised the probability of exporting outside Austria-Hungary by 4 to 18 percentage points.</p>
+      <a href="https://matyas-molnar.github.io/files/paris_exhibition.pdf" class="quiet-link" target="_blank" rel="noopener">Latest version (PDF) &rarr;</a>
+    </div>
+    <div class="quiet-card">
       <h3><a href="/ceu-ai-podcast-2026/">Teaching Analytics in the Age of AI</a></h3>
       <p>CEU podcast with Eduardo Ariño de la Rubia (July 2026) on how AI changes what we teach in data analysis, and how. Highlights and transcript.</p>
       <a href="/ceu-ai-podcast-2026/" class="quiet-link">Listen and read &rarr;</a>
