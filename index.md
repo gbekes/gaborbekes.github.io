@@ -11,7 +11,7 @@ permalink: /
 <p>Gábor Békés is associate professor of economics at <span class="institution-name">Central European University</span> (CEU) in Vienna and senior research fellow at the <span class="institution-name">ELTE KRTK Institute of Economics</span> (Budapest). He is also a research fellow at <span class="institution-name">CEPR</span> and <span class="institution-name">Centro LdA</span>, and an external advisor to the <span class="institution-name">Microsoft AI Economy Institute</span>. He is an applied economist working on firm behavior, international economics, economic geography and organizations, mostly with large firm-, transaction- and person-level microdata. His work has appeared in Management Science, the Journal of International Economics and Economic Policy. With Gábor Kézdi, he wrote the textbook <em>Data Analysis for Business, Economics, and Policy</em> (Cambridge University Press, 2021). He has done policy work for the ECB and the European Commission. He received an MSc in Economics from the LSE in 2000 and his PhD from CEU in 2007. His <span class="institution-name">Data Analysis and AI Lab</span> supports research, produces education materials, and helps link academia and industry.</p>
 
 <p>
-  <a href="/assets/pdf/CV_BekesGabor.pdf?v=2026-10" class="btn btn--primary" target="_blank" rel="noopener">Download CV</a>
+  <a href="/assets/pdf/CV_BekesGabor.pdf?v=2026-12" class="btn btn--primary" target="_blank" rel="noopener">Download CV</a>
   <a href="/research/" class="btn">Research</a>
   <a href="/policy/" class="btn">Policy</a>
   <a href="mailto:bekesg@ceu.edu" class="btn">Email</a>
