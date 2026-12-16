@@ -1169,7 +1169,7 @@ Balázs Muraközy
 </ul></li>
 <li><strong>Checks and robustness</strong>
 <ul>
-<li>later awards, firms that applied and lost, pre-trends</li>
+<li>firms that applied and lost, later awards, modelling choices</li>
 </ul></li>
 <li><strong>Mechanisms and policy</strong></li>
 </ul>
@@ -1353,7 +1353,7 @@ Balázs Muraközy
 <div class="pts sm">
 <ul>
 <li>Mean change in logs from the year before the award, for each group.</li>
-<li>Dotted lines: the gap (DiD) in each year; the gap three years on is the estimate.</li>
+<li>Dotted lines: the gap (DiD) in each year.</li>
 <li>Employment and sales: comparison firms fall, recipients change little.</li>
 <li>TFP index: recipients fall, comparison firms change little.</li>
 <li>Both groups grow before the award.</li>
@@ -1487,25 +1487,8 @@ Balázs Muraközy
 <section id="checks-and-robustness" class="slide level2 divider center">
 <h2>3 · Checks and robustness</h2>
 </section>
-<section id="nofuture" class="slide level2 center">
-<h2>Check 1: removing the conditioning on later awards</h2>
-<div class="split">
-<div class="pts sm">
-<ul>
-<li><strong>Preferred</strong>: recipients until their next award; comparison firms with no award to <em>g</em>+<em>h</em>.</li>
-<li>Recipients through later awards.</li>
-<li>All non-recipients of <em>g</em> as comparison firms.</li>
-<li>Both: no conditioning on the future.</li>
-<li>Both, scaled to one award.</li>
-</ul>
-</div>
-<div class="stage" data-chart="nofuture"></div>
-</div>
-<p><span class="source">Note: three years after the award; bar: lowest to highest of the five estimates; dot: the preferred estimate. Scaling: recipients are 0.10, 0.12 and 0.14 more likely to receive an award in <em>g</em>+1, <em>g</em>+2 and <em>g</em>+3.</span></p>
-<p><span class="more"><a href="#/x-nofuture">The five estimates</a> · <a href="#/x-rule">From the never-again rule to the preferred model</a></span></p>
-</section>
 <section id="losers" class="slide level2 center">
-<h2>Check 2: firms that applied and lost</h2>
+<h2>Check 1: firms that applied and lost</h2>
 <div class="split">
 <div class="pts sm">
 <ul>
@@ -1525,7 +1508,7 @@ Balázs Muraközy
 <p><span class="source">Note: preferred cells and covariates; 95% intervals; at +3 standard errors in parentheses. Losers: Treasury register of state support. Recipients: public list of supported projects, award year by contract. <a href="#/x-losers">Both rules, whole economy</a></span></p>
 </section>
 <section id="losdist" class="slide level2 center">
-<h2>Check 2: losers do slightly better than non-applicants</h2>
+<h2>Check 1: losers do slightly better than non-applicants</h2>
 <div class="split">
 <div class="pts sm">
 <ul>
@@ -1544,89 +1527,22 @@ Balázs Muraközy
 </div>
 <p><span class="source">Note: 3,943 recipient events, later awards included, no conditioning on later awards on either side. No covariates. Did not apply: no application in <em>g</em>−1 or <em>g</em>.</span></p>
 </section>
-<section id="pretrend" class="slide level2 center">
-<h2>Check 3: pre-award trends</h2>
+<section id="nofuture" class="slide level2 center">
+<h2>Check 2: removing the conditioning on later awards</h2>
 <div class="split">
 <div class="pts sm">
 <ul>
-<li>The model without the growth covariate.</li>
-<li>Before the award recipients grow faster:
-<ul>
-<li>sales by 0.04 log points a year</li>
-<li>employment by 0.02</li>
-</ul></li>
-<li>Post-award estimates are within 0.01 of the preferred model.</li>
-<li>Red: the 95% robust set if the pre-award trend had continued in a straight line.</li>
+<li><strong>Preferred</strong>: recipients until their next award; comparison firms with no award to <em>g</em>+<em>h</em>.</li>
+<li>Recipients through later awards.</li>
+<li>All non-recipients of <em>g</em> as comparison firms.</li>
+<li>Both: no conditioning on the future.</li>
+<li>Both, scaled to one award.</li>
 </ul>
 </div>
-<div class="stage" data-chart="pretrend"></div>
+<div class="stage" data-chart="nofuture"></div>
 </div>
-<p><span class="source">Note: model without the growth covariate, 95% intervals. Red: robust sets of Rambachan and Roth (2023) at one and three years after the award.</span></p>
-</section>
-<section id="bounds" class="slide level2 center">
-<h2>Bounds under a continued pre-trend</h2>
-<div class="eq sm"><span class="acc hat cap"><i>β</i></span><sub><i>h</i></sub> = <i>τ</i><sub><i>h</i></sub> + <i>δ</i><sub><i>h</i></sub>,  with <i>τ</i><sub><i>h</i></sub> = 0 for <i>h</i> &lt; 0.  <i>δ</i><sub><i>h</i></sub>: the difference in trends between recipients and comparison firms without the award.<br>Smoothness:  | (<i>δ</i><sub><i>h</i>+1</sub> − <i>δ</i><sub><i>h</i></sub>) − (<i>δ</i><sub><i>h</i></sub> − <i>δ</i><sub><i>h</i>−1</sub>) | ≤ <i>M</i>  for all <i>h</i><br>Relative magnitudes:  | <i>δ</i><sub><i>h</i>+1</sub> − <i>δ</i><sub><i>h</i></sub> | ≤ <span class="acc bar"><i>M</i></span> · max<sub><i>s</i> &lt; 0</sub> | <i>δ</i><sub><i>s</i>+1</sub> − <i>δ</i><sub><i>s</i></sub> |  for <i>h</i> ≥ 0</div>
-<table class="caption-top" style="width:100%;">
-<colgroup>
-<col style="width: 16%">
-<col style="width: 9%">
-<col style="width: 16%">
-<col style="width: 16%">
-<col style="width: 11%">
-<col style="width: 16%">
-<col style="width: 11%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Three years after</th>
-<th style="text-align: right;">Estimate</th>
-<th style="text-align: center;"><em>M</em> = 0</th>
-<th style="text-align: center;"><em>M</em> = 0.01</th>
-<th style="text-align: right;">Breakdown <em>M</em></th>
-<th style="text-align: center;"><span class="acc bar"><em>M</em></span> = 1</th>
-<th style="text-align: right;">Breakdown <span class="acc bar"><em>M</em></span></th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Employment</td>
-<td style="text-align: right;">0.206</td>
-<td style="text-align: center;">[0.092, 0.143]</td>
-<td style="text-align: center;">[−0.040, 0.212]</td>
-<td style="text-align: right;">0.01</td>
-<td style="text-align: center;">[0.059, 0.201]</td>
-<td style="text-align: right;">1.5</td>
-</tr>
-<tr class="even">
-<td>Tangible assets</td>
-<td style="text-align: right;">0.405</td>
-<td style="text-align: center;">[0.252, 0.338]</td>
-<td style="text-align: center;">[0.133, 0.425]</td>
-<td style="text-align: right;">0.03</td>
-<td style="text-align: center;">[0.232, 0.326]</td>
-<td style="text-align: right;">&gt;2</td>
-</tr>
-<tr class="odd">
-<td>Sales</td>
-<td style="text-align: right;">0.231</td>
-<td style="text-align: center;">[0.043, 0.115]</td>
-<td style="text-align: center;">[−0.061, 0.215]</td>
-<td style="text-align: right;">0.01</td>
-<td style="text-align: center;">[0.023, 0.312]</td>
-<td style="text-align: right;">1.25</td>
-</tr>
-<tr class="even">
-<td>TFP index</td>
-<td style="text-align: right;">−0.053</td>
-<td style="text-align: center;">[−0.125, −0.074]</td>
-<td style="text-align: center;">[−0.211, 0.054]</td>
-<td style="text-align: right;">0.01</td>
-<td style="text-align: center;">[−0.153, 0.046]</td>
-<td style="text-align: right;">0.5</td>
-</tr>
-</tbody>
-</table>
-<p><span class="source">Note: 95% robust confidence sets (HonestDiD), model without the growth covariate, three pre-period coefficients. Breakdown: the smallest value at which the set includes zero.</span></p>
+<p><span class="source">Note: three years after the award; bar: lowest to highest of the five estimates; dot: the preferred estimate. Scaling: recipients are 0.10, 0.12 and 0.14 more likely to receive an award in <em>g</em>+1, <em>g</em>+2 and <em>g</em>+3.</span></p>
+<p><span class="more"><a href="#/x-nofuture">The five estimates</a> · <a href="#/x-rule">From the never-again rule to the preferred model</a></span></p>
 </section>
 <section id="checks" class="slide level2 center">
 <h2>Alternative modelling choices and robustness checks: methods</h2>
@@ -1650,8 +1566,9 @@ Balázs Muraközy
 </div>
 <div class="pts sm">
 <ul>
-<li><strong>Bounds</strong>
+<li><strong>Pre-trends and bounds</strong>
 <ul>
+<li>pre-award trends without the growth covariate</li>
 <li>Rambachan–Roth sets; Lee bounds</li>
 </ul></li>
 <li><strong>Not on the results chart</strong>
@@ -1664,7 +1581,7 @@ Balázs Muraközy
 </ul>
 </div>
 </div>
-<p><span class="more"><a href="#/x-rule">Comparison rule</a> · <a href="#/x-losers">Losers</a> · <a href="#/placebo">Placebo</a> · <a href="#/x-tfp">TFP</a> · <a href="#/x-exit">Exit</a> · <a href="#/x-samples">Samples</a></span></p>
+<p><span class="more"><a href="#/losers">Losers</a> · <a href="#/nofuture">Later awards</a> · <a href="#/x-rule">Comparison rule</a> · <a href="#/pretrend">Pre-trends</a> · <a href="#/bounds">Bounds</a> · <a href="#/placebo">Placebo</a> · <a href="#/x-tfp">TFP</a> · <a href="#/x-exit">Exit</a> · <a href="#/x-samples">Samples</a></span></p>
 </section>
 <section id="reading" class="slide level2 center">
 <h2>Alternative modelling choices and robustness checks: results</h2>
@@ -1857,7 +1774,93 @@ Balázs Muraközy
 <li>Scaling: recipients are 0.10, 0.12 and 0.14 more likely to receive an award in <em>g</em>+1, <em>g</em>+2 and <em>g</em>+3.</li>
 </ul>
 </div>
-<p><span class="more"><a href="#/x-rule">From the never-again rule to the preferred model</a> · Back to <a href="#/nofuture">Check 1</a></span></p>
+<p><span class="more"><a href="#/x-rule">From the never-again rule to the preferred model</a> · Back to <a href="#/nofuture">Check 2</a></span></p>
+</section>
+<section id="pretrend" class="slide level2 center" data-visibility="uncounted">
+<h2>Pre-award trends</h2>
+<div class="split">
+<div class="pts sm">
+<ul>
+<li>The model without the growth covariate.</li>
+<li>Before the award recipients grow faster:
+<ul>
+<li>sales by 0.04 log points a year</li>
+<li>employment by 0.02</li>
+</ul></li>
+<li>Post-award estimates are within 0.01 of the preferred model.</li>
+<li>Red: the 95% robust set if the pre-award trend had continued in a straight line.</li>
+</ul>
+</div>
+<div class="stage" data-chart="pretrend"></div>
+</div>
+<p><span class="source">Note: model without the growth covariate, 95% intervals. Red: robust sets of Rambachan and Roth (2023) at one and three years after the award.</span></p>
+<p><span class="more">Back to: <a href="#/checks">Alternative modelling choices: methods</a></span></p>
+</section>
+<section id="bounds" class="slide level2 center" data-visibility="uncounted">
+<h2>Bounds under a continued pre-trend</h2>
+<div class="eq sm"><span class="acc hat cap"><i>β</i></span><sub><i>h</i></sub> = <i>τ</i><sub><i>h</i></sub> + <i>δ</i><sub><i>h</i></sub>,  with <i>τ</i><sub><i>h</i></sub> = 0 for <i>h</i> &lt; 0.  <i>δ</i><sub><i>h</i></sub>: the difference in trends between recipients and comparison firms without the award.<br>Smoothness:  | (<i>δ</i><sub><i>h</i>+1</sub> − <i>δ</i><sub><i>h</i></sub>) − (<i>δ</i><sub><i>h</i></sub> − <i>δ</i><sub><i>h</i>−1</sub>) | ≤ <i>M</i>  for all <i>h</i><br>Relative magnitudes:  | <i>δ</i><sub><i>h</i>+1</sub> − <i>δ</i><sub><i>h</i></sub> | ≤ <span class="acc bar"><i>M</i></span> · max<sub><i>s</i> &lt; 0</sub> | <i>δ</i><sub><i>s</i>+1</sub> − <i>δ</i><sub><i>s</i></sub> |  for <i>h</i> ≥ 0</div>
+<table class="caption-top" style="width:100%;">
+<colgroup>
+<col style="width: 16%">
+<col style="width: 9%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 11%">
+<col style="width: 16%">
+<col style="width: 11%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Three years after</th>
+<th style="text-align: right;">Estimate</th>
+<th style="text-align: center;"><em>M</em> = 0</th>
+<th style="text-align: center;"><em>M</em> = 0.01</th>
+<th style="text-align: right;">Breakdown <em>M</em></th>
+<th style="text-align: center;"><span class="acc bar"><em>M</em></span> = 1</th>
+<th style="text-align: right;">Breakdown <span class="acc bar"><em>M</em></span></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Employment</td>
+<td style="text-align: right;">0.206</td>
+<td style="text-align: center;">[0.092, 0.143]</td>
+<td style="text-align: center;">[−0.040, 0.212]</td>
+<td style="text-align: right;">0.01</td>
+<td style="text-align: center;">[0.059, 0.201]</td>
+<td style="text-align: right;">1.5</td>
+</tr>
+<tr class="even">
+<td>Tangible assets</td>
+<td style="text-align: right;">0.405</td>
+<td style="text-align: center;">[0.252, 0.338]</td>
+<td style="text-align: center;">[0.133, 0.425]</td>
+<td style="text-align: right;">0.03</td>
+<td style="text-align: center;">[0.232, 0.326]</td>
+<td style="text-align: right;">&gt;2</td>
+</tr>
+<tr class="odd">
+<td>Sales</td>
+<td style="text-align: right;">0.231</td>
+<td style="text-align: center;">[0.043, 0.115]</td>
+<td style="text-align: center;">[−0.061, 0.215]</td>
+<td style="text-align: right;">0.01</td>
+<td style="text-align: center;">[0.023, 0.312]</td>
+<td style="text-align: right;">1.25</td>
+</tr>
+<tr class="even">
+<td>TFP index</td>
+<td style="text-align: right;">−0.053</td>
+<td style="text-align: center;">[−0.125, −0.074]</td>
+<td style="text-align: center;">[−0.211, 0.054]</td>
+<td style="text-align: right;">0.01</td>
+<td style="text-align: center;">[−0.153, 0.046]</td>
+<td style="text-align: right;">0.5</td>
+</tr>
+</tbody>
+</table>
+<p><span class="source">Note: 95% robust confidence sets (HonestDiD), model without the growth covariate, three pre-period coefficients. Breakdown: the smallest value at which the set includes zero.</span></p>
+<p><span class="more">Back to: <a href="#/pretrend">Pre-award trends</a> · <a href="#/checks">Alternative modelling choices: methods</a></span></p>
 </section>
 <section id="repeat" class="slide level2 center" data-visibility="uncounted">
 <h2>Recipients are more likely to receive further awards</h2>
@@ -2405,7 +2408,7 @@ Balázs Muraközy
 </tbody>
 </table>
 <p><span class="source">Note: each row adds one step to the row above; rows 1 to 6 end at the preferred model.</span></p>
-<p><span class="more">Back to <a href="#/nofuture">Check 1</a></span></p>
+<p><span class="more">Back to <a href="#/nofuture">Check 2</a></span></p>
 </section>
 <section id="x-losers" class="slide level2 center" data-visibility="uncounted">
 <h2>Firms that applied and lost: both rules and the whole economy</h2>
@@ -2496,7 +2499,7 @@ Balázs Muraközy
 </tbody>
 </table>
 <p><span class="source">Note: firms with 10–249 employees; preferred cells and covariates; standard errors in parentheses.</span></p>
-<p><span class="more">Back to <a href="#/losers">Check 2</a></span></p>
+<p><span class="more">Back to <a href="#/losers">Check 1</a></span></p>
 </section>
 <section id="x-exit" class="slide level2 center" data-visibility="uncounted">
 <h2>Exit</h2>
@@ -8571,47 +8574,26 @@ window.LIB.DATA = {
 </script>
 
     <!-- Ministry of Finance support statement, PM-KRTK contract point 6.5 (Hungarian or English text by page language, subsidies/pm-input/pm-disclaimer.txt). Added to the title slide, with a link to the other language. -->
-
     <script>
-
     document.addEventListener('DOMContentLoaded', () => {
-
       const t = document.getElementById('title-slide');
-
       if (!t) return;
-
       const p = document.createElement('p');
-
       p.className = 'statement';
-
       const hu = /^hu/.test(document.documentElement.lang || '');
-
       p.textContent = hu
-
-        ? 'Ez a tanulmány a Pénzügyminisztérium támogatásával készült. A tanulmányban kifejtett nézetek kizárólag a szerzők nézetei, és nem feltétlenül tükrözik a Pénzügyminisztérium álláspontját. Diák v0.12.'
-
-        : 'This study was supported by the Hungarian Ministry of Finance. The views expressed in this paper are solely those of the authors and do not necessarily reflect the views of the Hungarian Ministry of Finance. Slides v0.12.';
-
+        ? 'Ez a tanulmány a Pénzügyminisztérium támogatásával készült. A tanulmányban kifejtett nézetek kizárólag a szerzők nézetei, és nem feltétlenül tükrözik a Pénzügyminisztérium álláspontját. Diák v0.13.'
+        : 'This study was supported by the Hungarian Ministry of Finance. The views expressed in this paper are solely those of the authors and do not necessarily reflect the views of the Hungarian Ministry of Finance. Slides v0.13.';
       t.appendChild(p);
-
       // link to the other language: public site has en/ and hu/ folders, the repo has index.html and index-hu.html
-
       const a = document.createElement('a');
-
       a.className = 'langswitch';
-
       const site = /\/(en|hu)\/(index\.html)?$/.test(location.pathname);
-
       a.href = site ? (hu ? '../en/' : '../hu/') : (hu ? 'index.html' : 'index-hu.html');
-
       a.textContent = hu ? 'English version' : 'Magyar változat';
-
       t.appendChild(a);
-
     });
-
     </script>
-
     <script id="quarto-html-after-body" type="application/javascript">
       window.document.addEventListener("DOMContentLoaded", function (event) {
         const tabsets =  window.document.querySelectorAll(".panel-tabset-tabby")

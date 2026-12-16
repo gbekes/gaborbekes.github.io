@@ -1169,7 +1169,7 @@ Muraközy Balázs
 </ul></li>
 <li><strong>Ellenőrzések és robusztusság</strong>
 <ul>
-<li>későbbi támogatások, vesztes pályázók, előtrendek</li>
+<li>vesztes pályázók, későbbi támogatások, modellezési döntések</li>
 </ul></li>
 <li><strong>Mechanizmusok és gazdaságpolitika</strong></li>
 </ul>
@@ -1353,7 +1353,7 @@ Muraközy Balázs
 <div class="pts sm">
 <ul>
 <li>Átlagos logváltozás a támogatás előtti évhez képest, csoportonként.</li>
-<li>Pontozott vonalak: a különbség (DiD) évente; a három év utáni különbség a becslés.</li>
+<li>Pontozott vonalak: a különbség (DiD) évente.</li>
 <li>Létszám és árbevétel: a kontrollcégek esnek, a nyertesek alig változnak.</li>
 <li>TFP-index: a nyertesek esnek, a kontrollcégek alig változnak.</li>
 <li>A támogatás előtt mindkét csoport nő.</li>
@@ -1487,25 +1487,8 @@ Muraközy Balázs
 <section id="ellenőrzések-és-robusztusság" class="slide level2 divider center">
 <h2>3 · Ellenőrzések és robusztusság</h2>
 </section>
-<section id="nofuture" class="slide level2 center">
-<h2>1. ellenőrzés: a későbbi támogatásokra való kondicionálás elhagyása</h2>
-<div class="split">
-<div class="pts sm">
-<ul>
-<li><strong>Fő modell</strong>: nyertesek a következő támogatásukig; kontrollcégek támogatás nélkül <em>g</em>+<em>h</em>-ig.</li>
-<li>Nyertesek a későbbi támogatásokon át is.</li>
-<li>A <em>g</em> év összes nem nyertese kontrollcég.</li>
-<li>Mindkettő: nincs kondicionálás a jövőre.</li>
-<li>Mindkettő, egy támogatásra skálázva.</li>
-</ul>
-</div>
-<div class="stage" data-chart="nofuture"></div>
-</div>
-<p><span class="source">Megjegyzés: három évvel a támogatás után; sáv: az öt becslés legkisebbjétől a legnagyobbikáig; pont: a fő becslés. Skálázás: a nyertesek 0,10-dal, 0,12-vel és 0,14-gyel nagyobb eséllyel nyernek <em>g</em>+1-ben, <em>g</em>+2-ben és <em>g</em>+3-ban.</span></p>
-<p><span class="more"><a href="#/x-nofuture">Az öt becslés</a> · <a href="#/x-rule">A soha-többé szabálytól a fő modellig</a></span></p>
-</section>
 <section id="losers" class="slide level2 center">
-<h2>2. ellenőrzés: vesztes pályázók</h2>
+<h2>1. ellenőrzés: vesztes pályázók</h2>
 <div class="split">
 <div class="pts sm">
 <ul>
@@ -1525,7 +1508,7 @@ Muraközy Balázs
 <p><span class="source">Megjegyzés: a fő modell cellái és kontrollváltozói; 95%-os intervallumok; +3-nál zárójelben a standard hibák. Vesztesek: állami támogatások nyilvántartása. Nyertesek: a támogatott projektek nyilvános listája, támogatási év a szerződés szerint. <a href="#/x-losers">Mindkét szabály, a teljes gazdaság</a></span></p>
 </section>
 <section id="losdist" class="slide level2 center">
-<h2>2. ellenőrzés: a vesztesek kicsit jobban teljesítenek a nem pályázóknál</h2>
+<h2>1. ellenőrzés: a vesztesek kicsit jobban teljesítenek a nem pályázóknál</h2>
 <div class="split">
 <div class="pts sm">
 <ul>
@@ -1544,89 +1527,22 @@ Muraközy Balázs
 </div>
 <p><span class="source">Megjegyzés: 3 943 nyertes esemény, a későbbi támogatásokkal együtt, egyik oldalon sincs kondicionálás a későbbi támogatásokra. Kontrollváltozók nélkül. Nem pályázott: nincs pályázat <em>g</em>−1-ben vagy <em>g</em>-ben.</span></p>
 </section>
-<section id="pretrend" class="slide level2 center">
-<h2>3. ellenőrzés: támogatás előtti trendek</h2>
+<section id="nofuture" class="slide level2 center">
+<h2>2. ellenőrzés: a későbbi támogatásokra való kondicionálás elhagyása</h2>
 <div class="split">
 <div class="pts sm">
 <ul>
-<li>A modell a növekedési kontrollváltozó nélkül.</li>
-<li>A támogatás előtt a nyertesek gyorsabban nőnek:
-<ul>
-<li>árbevétel évi 0,04 logponttal</li>
-<li>létszám 0,02-dal</li>
-</ul></li>
-<li>A támogatás utáni becslések a fő modelltől 0,01-en belül vannak.</li>
-<li>Piros: a 95%-os robusztus halmaz, ha a támogatás előtti trend egyenesen folytatódott volna.</li>
+<li><strong>Fő modell</strong>: nyertesek a következő támogatásukig; kontrollcégek támogatás nélkül <em>g</em>+<em>h</em>-ig.</li>
+<li>Nyertesek a későbbi támogatásokon át is.</li>
+<li>A <em>g</em> év összes nem nyertese kontrollcég.</li>
+<li>Mindkettő: nincs kondicionálás a jövőre.</li>
+<li>Mindkettő, egy támogatásra skálázva.</li>
 </ul>
 </div>
-<div class="stage" data-chart="pretrend"></div>
+<div class="stage" data-chart="nofuture"></div>
 </div>
-<p><span class="source">Megjegyzés: modell a növekedési kontrollváltozó nélkül, 95%-os intervallumok. Piros: Rambachan és Roth (2023) robusztus halmazai egy és három évvel a támogatás után.</span></p>
-</section>
-<section id="bounds" class="slide level2 center">
-<h2>Korlátok folytatódó előtrend mellett</h2>
-<div class="eq sm"><span class="acc hat cap"><i>β</i></span><sub><i>h</i></sub> = <i>τ</i><sub><i>h</i></sub> + <i>δ</i><sub><i>h</i></sub>,  ahol <i>τ</i><sub><i>h</i></sub> = 0, ha <i>h</i> &lt; 0.  <i>δ</i><sub><i>h</i></sub>: a nyertesek és a kontrollcégek trendjének különbsége támogatás nélkül.<br>Simaság:  | (<i>δ</i><sub><i>h</i>+1</sub> − <i>δ</i><sub><i>h</i></sub>) − (<i>δ</i><sub><i>h</i></sub> − <i>δ</i><sub><i>h</i>−1</sub>) | ≤ <i>M</i>  minden <i>h</i>-ra<br>Relatív nagyság:  | <i>δ</i><sub><i>h</i>+1</sub> − <i>δ</i><sub><i>h</i></sub> | ≤ <span class="acc bar"><i>M</i></span> · max<sub><i>s</i> &lt; 0</sub> | <i>δ</i><sub><i>s</i>+1</sub> − <i>δ</i><sub><i>s</i></sub> |  ha <i>h</i> ≥ 0</div>
-<table class="caption-top" style="width:100%;">
-<colgroup>
-<col style="width: 16%">
-<col style="width: 9%">
-<col style="width: 16%">
-<col style="width: 16%">
-<col style="width: 11%">
-<col style="width: 16%">
-<col style="width: 11%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Három év után</th>
-<th style="text-align: right;">Becslés</th>
-<th style="text-align: center;"><em>M</em> = 0</th>
-<th style="text-align: center;"><em>M</em> = 0,01</th>
-<th style="text-align: right;">Áttörési <em>M</em></th>
-<th style="text-align: center;"><span class="acc bar"><em>M</em></span> = 1</th>
-<th style="text-align: right;">Áttörési <span class="acc bar"><em>M</em></span></th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Létszám</td>
-<td style="text-align: right;">0,206</td>
-<td style="text-align: center;">[0,092; 0,143]</td>
-<td style="text-align: center;">[−0,040; 0,212]</td>
-<td style="text-align: right;">0,01</td>
-<td style="text-align: center;">[0,059; 0,201]</td>
-<td style="text-align: right;">1,5</td>
-</tr>
-<tr class="even">
-<td>Tárgyi eszközök</td>
-<td style="text-align: right;">0,405</td>
-<td style="text-align: center;">[0,252; 0,338]</td>
-<td style="text-align: center;">[0,133; 0,425]</td>
-<td style="text-align: right;">0,03</td>
-<td style="text-align: center;">[0,232; 0,326]</td>
-<td style="text-align: right;">&gt;2</td>
-</tr>
-<tr class="odd">
-<td>Árbevétel</td>
-<td style="text-align: right;">0,231</td>
-<td style="text-align: center;">[0,043; 0,115]</td>
-<td style="text-align: center;">[−0,061; 0,215]</td>
-<td style="text-align: right;">0,01</td>
-<td style="text-align: center;">[0,023; 0,312]</td>
-<td style="text-align: right;">1,25</td>
-</tr>
-<tr class="even">
-<td>TFP-index</td>
-<td style="text-align: right;">−0,053</td>
-<td style="text-align: center;">[−0,125; −0,074]</td>
-<td style="text-align: center;">[−0,211; 0,054]</td>
-<td style="text-align: right;">0,01</td>
-<td style="text-align: center;">[−0,153; 0,046]</td>
-<td style="text-align: right;">0,5</td>
-</tr>
-</tbody>
-</table>
-<p><span class="source">Megjegyzés: 95%-os robusztus konfidenciahalmazok (HonestDiD), modell a növekedési kontrollváltozó nélkül, három támogatás előtti együttható. Áttörési érték: a legkisebb érték, amelynél a halmaz tartalmazza a nullát.</span></p>
+<p><span class="source">Megjegyzés: három évvel a támogatás után; sáv: az öt becslés legkisebbjétől a legnagyobbikáig; pont: a fő becslés. Skálázás: a nyertesek 0,10-dal, 0,12-vel és 0,14-gyel nagyobb eséllyel nyernek <em>g</em>+1-ben, <em>g</em>+2-ben és <em>g</em>+3-ban.</span></p>
+<p><span class="more"><a href="#/x-nofuture">Az öt becslés</a> · <a href="#/x-rule">A soha-többé szabálytól a fő modellig</a></span></p>
 </section>
 <section id="checks" class="slide level2 center">
 <h2>Alternatív modellezési döntések és robusztussági ellenőrzések: módszerek</h2>
@@ -1650,8 +1566,9 @@ Muraközy Balázs
 </div>
 <div class="pts sm">
 <ul>
-<li><strong>Korlátok</strong>
+<li><strong>Előtrendek és korlátok</strong>
 <ul>
+<li>támogatás előtti trendek a növekedési kontrollváltozó nélkül</li>
 <li>Rambachan–Roth-halmazok; Lee-korlátok</li>
 </ul></li>
 <li><strong>Nincs az eredményábrán</strong>
@@ -1664,7 +1581,7 @@ Muraközy Balázs
 </ul>
 </div>
 </div>
-<p><span class="more"><a href="#/x-rule">Kontrollszabály</a> · <a href="#/x-losers">Vesztesek</a> · <a href="#/placebo">Placebo</a> · <a href="#/x-tfp">TFP</a> · <a href="#/x-exit">Kilépés</a> · <a href="#/x-samples">Minták</a></span></p>
+<p><span class="more"><a href="#/losers">Vesztesek</a> · <a href="#/nofuture">Későbbi támogatások</a> · <a href="#/x-rule">Kontrollszabály</a> · <a href="#/pretrend">Előtrendek</a> · <a href="#/bounds">Korlátok</a> · <a href="#/placebo">Placebo</a> · <a href="#/x-tfp">TFP</a> · <a href="#/x-exit">Kilépés</a> · <a href="#/x-samples">Minták</a></span></p>
 </section>
 <section id="reading" class="slide level2 center">
 <h2>Alternatív modellezési döntések és robusztussági ellenőrzések: eredmények</h2>
@@ -1857,7 +1774,93 @@ Muraközy Balázs
 <li>Skálázás: a nyertesek 0,10-dal, 0,12-vel és 0,14-gyel nagyobb eséllyel nyernek <em>g</em>+1-ben, <em>g</em>+2-ben és <em>g</em>+3-ban.</li>
 </ul>
 </div>
-<p><span class="more"><a href="#/x-rule">A soha-többé szabálytól a fő modellig</a> · Vissza: <a href="#/nofuture">1. ellenőrzés</a></span></p>
+<p><span class="more"><a href="#/x-rule">A soha-többé szabálytól a fő modellig</a> · Vissza: <a href="#/nofuture">2. ellenőrzés</a></span></p>
+</section>
+<section id="pretrend" class="slide level2 center" data-visibility="uncounted">
+<h2>Támogatás előtti trendek</h2>
+<div class="split">
+<div class="pts sm">
+<ul>
+<li>A modell a növekedési kontrollváltozó nélkül.</li>
+<li>A támogatás előtt a nyertesek gyorsabban nőnek:
+<ul>
+<li>árbevétel évi 0,04 logponttal</li>
+<li>létszám 0,02-dal</li>
+</ul></li>
+<li>A támogatás utáni becslések a fő modelltől 0,01-en belül vannak.</li>
+<li>Piros: a 95%-os robusztus halmaz, ha a támogatás előtti trend egyenesen folytatódott volna.</li>
+</ul>
+</div>
+<div class="stage" data-chart="pretrend"></div>
+</div>
+<p><span class="source">Megjegyzés: modell a növekedési kontrollváltozó nélkül, 95%-os intervallumok. Piros: Rambachan és Roth (2023) robusztus halmazai egy és három évvel a támogatás után.</span></p>
+<p><span class="more">Vissza: <a href="#/checks">Alternatív modellezési döntések: módszerek</a></span></p>
+</section>
+<section id="bounds" class="slide level2 center" data-visibility="uncounted">
+<h2>Korlátok folytatódó előtrend mellett</h2>
+<div class="eq sm"><span class="acc hat cap"><i>β</i></span><sub><i>h</i></sub> = <i>τ</i><sub><i>h</i></sub> + <i>δ</i><sub><i>h</i></sub>,  ahol <i>τ</i><sub><i>h</i></sub> = 0, ha <i>h</i> &lt; 0.  <i>δ</i><sub><i>h</i></sub>: a nyertesek és a kontrollcégek trendjének különbsége támogatás nélkül.<br>Simaság:  | (<i>δ</i><sub><i>h</i>+1</sub> − <i>δ</i><sub><i>h</i></sub>) − (<i>δ</i><sub><i>h</i></sub> − <i>δ</i><sub><i>h</i>−1</sub>) | ≤ <i>M</i>  minden <i>h</i>-ra<br>Relatív nagyság:  | <i>δ</i><sub><i>h</i>+1</sub> − <i>δ</i><sub><i>h</i></sub> | ≤ <span class="acc bar"><i>M</i></span> · max<sub><i>s</i> &lt; 0</sub> | <i>δ</i><sub><i>s</i>+1</sub> − <i>δ</i><sub><i>s</i></sub> |  ha <i>h</i> ≥ 0</div>
+<table class="caption-top" style="width:100%;">
+<colgroup>
+<col style="width: 16%">
+<col style="width: 9%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 11%">
+<col style="width: 16%">
+<col style="width: 11%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Három év után</th>
+<th style="text-align: right;">Becslés</th>
+<th style="text-align: center;"><em>M</em> = 0</th>
+<th style="text-align: center;"><em>M</em> = 0,01</th>
+<th style="text-align: right;">Áttörési <em>M</em></th>
+<th style="text-align: center;"><span class="acc bar"><em>M</em></span> = 1</th>
+<th style="text-align: right;">Áttörési <span class="acc bar"><em>M</em></span></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Létszám</td>
+<td style="text-align: right;">0,206</td>
+<td style="text-align: center;">[0,092; 0,143]</td>
+<td style="text-align: center;">[−0,040; 0,212]</td>
+<td style="text-align: right;">0,01</td>
+<td style="text-align: center;">[0,059; 0,201]</td>
+<td style="text-align: right;">1,5</td>
+</tr>
+<tr class="even">
+<td>Tárgyi eszközök</td>
+<td style="text-align: right;">0,405</td>
+<td style="text-align: center;">[0,252; 0,338]</td>
+<td style="text-align: center;">[0,133; 0,425]</td>
+<td style="text-align: right;">0,03</td>
+<td style="text-align: center;">[0,232; 0,326]</td>
+<td style="text-align: right;">&gt;2</td>
+</tr>
+<tr class="odd">
+<td>Árbevétel</td>
+<td style="text-align: right;">0,231</td>
+<td style="text-align: center;">[0,043; 0,115]</td>
+<td style="text-align: center;">[−0,061; 0,215]</td>
+<td style="text-align: right;">0,01</td>
+<td style="text-align: center;">[0,023; 0,312]</td>
+<td style="text-align: right;">1,25</td>
+</tr>
+<tr class="even">
+<td>TFP-index</td>
+<td style="text-align: right;">−0,053</td>
+<td style="text-align: center;">[−0,125; −0,074]</td>
+<td style="text-align: center;">[−0,211; 0,054]</td>
+<td style="text-align: right;">0,01</td>
+<td style="text-align: center;">[−0,153; 0,046]</td>
+<td style="text-align: right;">0,5</td>
+</tr>
+</tbody>
+</table>
+<p><span class="source">Megjegyzés: 95%-os robusztus konfidenciahalmazok (HonestDiD), modell a növekedési kontrollváltozó nélkül, három támogatás előtti együttható. Áttörési érték: a legkisebb érték, amelynél a halmaz tartalmazza a nullát.</span></p>
+<p><span class="more">Vissza: <a href="#/pretrend">Támogatás előtti trendek</a> · <a href="#/checks">Alternatív modellezési döntések: módszerek</a></span></p>
 </section>
 <section id="repeat" class="slide level2 center" data-visibility="uncounted">
 <h2>A nyertesek nagyobb eséllyel kapnak további támogatást</h2>
@@ -2405,7 +2408,7 @@ Muraközy Balázs
 </tbody>
 </table>
 <p><span class="source">Megjegyzés: minden sor egy lépést ad hozzá az előzőhöz; az 1–6. sor a fő modellnél ér véget.</span></p>
-<p><span class="more">Vissza: <a href="#/nofuture">1. ellenőrzés</a></span></p>
+<p><span class="more">Vissza: <a href="#/nofuture">2. ellenőrzés</a></span></p>
 </section>
 <section id="x-losers" class="slide level2 center" data-visibility="uncounted">
 <h2>Vesztes pályázók: mindkét szabály és a teljes gazdaság</h2>
@@ -2496,7 +2499,7 @@ Muraközy Balázs
 </tbody>
 </table>
 <p><span class="source">Megjegyzés: 10–249 fős cégek; a fő modell cellái és kontrollváltozói; zárójelben a standard hibák.</span></p>
-<p><span class="more">Vissza: <a href="#/losers">2. ellenőrzés</a></span></p>
+<p><span class="more">Vissza: <a href="#/losers">1. ellenőrzés</a></span></p>
 </section>
 <section id="x-exit" class="slide level2 center" data-visibility="uncounted">
 <h2>Kilépés</h2>
@@ -8571,47 +8574,26 @@ window.LIB.DATA = {
 </script>
 
     <!-- Ministry of Finance support statement, PM-KRTK contract point 6.5 (Hungarian or English text by page language, subsidies/pm-input/pm-disclaimer.txt). Added to the title slide, with a link to the other language. -->
-
     <script>
-
     document.addEventListener('DOMContentLoaded', () => {
-
       const t = document.getElementById('title-slide');
-
       if (!t) return;
-
       const p = document.createElement('p');
-
       p.className = 'statement';
-
       const hu = /^hu/.test(document.documentElement.lang || '');
-
       p.textContent = hu
-
-        ? 'Ez a tanulmány a Pénzügyminisztérium támogatásával készült. A tanulmányban kifejtett nézetek kizárólag a szerzők nézetei, és nem feltétlenül tükrözik a Pénzügyminisztérium álláspontját. Diák v0.12.'
-
-        : 'This study was supported by the Hungarian Ministry of Finance. The views expressed in this paper are solely those of the authors and do not necessarily reflect the views of the Hungarian Ministry of Finance. Slides v0.12.';
-
+        ? 'Ez a tanulmány a Pénzügyminisztérium támogatásával készült. A tanulmányban kifejtett nézetek kizárólag a szerzők nézetei, és nem feltétlenül tükrözik a Pénzügyminisztérium álláspontját. Diák v0.13.'
+        : 'This study was supported by the Hungarian Ministry of Finance. The views expressed in this paper are solely those of the authors and do not necessarily reflect the views of the Hungarian Ministry of Finance. Slides v0.13.';
       t.appendChild(p);
-
       // link to the other language: public site has en/ and hu/ folders, the repo has index.html and index-hu.html
-
       const a = document.createElement('a');
-
       a.className = 'langswitch';
-
       const site = /\/(en|hu)\/(index\.html)?$/.test(location.pathname);
-
       a.href = site ? (hu ? '../en/' : '../hu/') : (hu ? 'index.html' : 'index-hu.html');
-
       a.textContent = hu ? 'English version' : 'Magyar változat';
-
       t.appendChild(a);
-
     });
-
     </script>
-
     <script id="quarto-html-after-body" type="application/javascript">
       window.document.addEventListener("DOMContentLoaded", function (event) {
         const tabsets =  window.document.querySelectorAll(".panel-tabset-tabby")
