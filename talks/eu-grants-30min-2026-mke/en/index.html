@@ -1433,70 +1433,8 @@ Balázs Muraközy
 <div class="stack">
 <div class="stage tall" data-chart="groups"></div>
 <span class="fragment groups-step"></span>
-<p><span class="source">Note: mean change from the year before to three years after the award; dotted lines: gap (DiD). Comparison firms weighted to the recipients’ cells, no covariates. Technology intensity: Eurostat groups of the two-digit industry at <em>g</em>−1. Source: award register and KRTK firm panel.</span></p>
+<p><span class="source">Note: mean change from the year before to three years after the award; dotted lines: gap (DiD). Comparison firms weighted to the recipients’ cells, no covariates. Technology intensity: Eurostat groups of the two-digit industry at <em>g</em>−1. Source: award register and KRTK firm panel. <a href="#/het">By award number and award size</a></span></p>
 </div>
-</section>
-<section id="het" class="slide level2 center">
-<h2>Effects by award number and award size</h2>
-<table class="caption-top">
-<colgroup>
-<col style="width: 20%">
-<col style="width: 20%">
-<col style="width: 20%">
-<col style="width: 20%">
-<col style="width: 20%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Three years after the award</th>
-<th style="text-align: right;">Employment</th>
-<th style="text-align: right;">Sales</th>
-<th style="text-align: right;">Tangible assets</th>
-<th style="text-align: right;">TFP index</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>First award</td>
-<td style="text-align: right;">0.24 (0.02)</td>
-<td style="text-align: right;">0.28 (0.02)</td>
-<td style="text-align: right;">0.54 (0.03)</td>
-<td style="text-align: right;">−0.08 (0.01)</td>
-</tr>
-<tr class="even">
-<td>Third or later award</td>
-<td style="text-align: right;">0.16 (0.02)</td>
-<td style="text-align: right;">0.17 (0.03)</td>
-<td style="text-align: right;">0.23 (0.03)</td>
-<td style="text-align: right;">−0.01 (0.02)</td>
-</tr>
-<tr class="odd">
-<td>Largest 25% of awards</td>
-<td style="text-align: right;">0.28 (0.02)</td>
-<td style="text-align: right;">0.31 (0.03)</td>
-<td style="text-align: right;">0.75 (0.03)</td>
-<td style="text-align: right;">−0.12 (0.02)</td>
-</tr>
-<tr class="even">
-<td>Smallest 25% of awards</td>
-<td style="text-align: right;">0.15 (0.02)</td>
-<td style="text-align: right;">0.16 (0.03)</td>
-<td style="text-align: right;">0.13 (0.02)</td>
-<td style="text-align: right;">0.00 (0.02)</td>
-</tr>
-</tbody>
-</table>
-<div class="pts sm">
-<ul>
-<li>Award number is a cell variable: each row has its own comparison firms.</li>
-<li>Award size: the award relative to the firm’s tangible assets at <em>g</em>−1.
-<ul>
-<li>only recipients are split, so the pattern is descriptive</li>
-</ul></li>
-</ul>
-</div>
-<p><span class="source">Note: the preferred model, three years after the award; standard errors in parentheses. Largest 25% of awards: above 33% of tangible assets; smallest 25%: below 6%.</span></p>
-<p><span class="more"><a href="#/byn">By award number</a> · <a href="#/dose">By award size and firm size</a> · <a href="#/repeat">Further awards</a></span></p>
 </section>
 <section id="samples3" class="slide level2 center">
 <h2>The main estimates in three samples</h2>
@@ -1523,31 +1461,12 @@ Balázs Muraközy
 <li>employment: +0.06 (0.03)</li>
 <li>tangible assets: +0.26 (0.04)</li>
 </ul></li>
+<li>Recipients are ahead of losers and non-applicants at every percentile.</li>
 </ul>
 </div>
 <div class="stage" data-chart="losers-es"></div>
 </div>
-<p><span class="source">Note: preferred cells and covariates; 95% intervals; at +3 standard errors in parentheses. Losers: Treasury register of state support. Recipients: public list of supported projects, award year by contract. Losers against non-applicants: mean change to <em>g</em>+3, no covariates. <a href="#/x-losers">Both rules, whole economy</a></span></p>
-</section>
-<section id="losdist" class="slide level2 center">
-<h2>Check 1: losers do slightly better than non-applicants</h2>
-<div class="split">
-<div class="pts sm">
-<ul>
-<li>Non-recipients of <em>g</em> in the recipients’ cells:
-<ul>
-<li>8.1% applied and lost</li>
-<li>71.0% did not apply</li>
-<li>20.9% applied, with another outcome</li>
-</ul></li>
-<li>Recipients are ahead of both at every percentile.</li>
-<li>Losers against non-applicants, mean change in employment: +0.06 (0.03).</li>
-<li>Losing more than 0.5 log points (39%): 12.4% and 13.7%. Recipients: 4.1%.</li>
-</ul>
-</div>
-<div class="stage" data-chart="losdist"></div>
-</div>
-<p><span class="source">Note: 3,943 recipient events, later awards included, no conditioning on later awards on either side. No covariates. Did not apply: no application in <em>g</em>−1 or <em>g</em>.</span></p>
+<p><span class="source">Note: preferred cells and covariates; 95% intervals; at +3 standard errors in parentheses. Losers: Treasury register of state support. Recipients: public list of supported projects, award year by contract. Losers against non-applicants: mean change to <em>g</em>+3, no covariates. <a href="#/x-losers">Both rules, whole economy</a> · <a href="#/losdist">Distributions</a></span></p>
 </section>
 <section id="nofuture" class="slide level2 center">
 <h2>Check 2: the impact of modelling choices on later awards</h2>
@@ -1669,27 +1588,6 @@ Balázs Muraközy
 <li><strong>An unintended consequence:</strong> firms orient towards projects that get funds.</li>
 </ul>
 </div>
-</section>
-<section id="answer" class="slide level2 center">
-<h2>Three years after an award</h2>
-<div class="stats four">
-<div class="stat">
-<p><span class="k b">+0.40</span> <span class="band">0.25 to 0.40</span> <span class="l">tangible assets</span></p>
-</div>
-<div class="stat">
-<p><span class="k b">+0.20</span> <span class="band">0.09 to 0.20</span> <span class="l">employment</span></p>
-</div>
-<div class="stat">
-<p><span class="k b">+0.23</span> <span class="band">0.04 to 0.23</span> <span class="l">sales</span></p>
-</div>
-<div class="stat">
-<p><span class="k b">−0.05</span> <span class="band">−0.12 to −0.05</span> <span class="l">productivity (TFP index)</span></p>
-</div>
-</div>
-<div class="prose">
-<p><span class="q">Why do comparison firms shrink: a temporary shock, or firms that were not viable?</span></p>
-</div>
-<p><span class="source">Note: log points against comparison firms. Large figure: the preferred estimate. Band: from the lower end of the 95% robust set under a straight-line continuation of the pre-award trend, to the preferred estimate.</span></p>
 </section>
 <section id="extensions" class="slide level2 divider center" data-visibility="uncounted">
 <h2>Extensions</h2>
@@ -1915,6 +1813,68 @@ Balázs Muraközy
 </table>
 <p><span class="source">Note: 95% robust confidence sets (HonestDiD), model without the growth covariate, three pre-period coefficients. Breakdown: the smallest value at which the set includes zero.</span></p>
 <p><span class="more">Back to: <a href="#/pretrend">Pre-award trends</a> · <a href="#/checks">Alternative modelling choices: methods</a></span></p>
+</section>
+<section id="het" class="slide level2 center" data-visibility="uncounted">
+<h2>Effects by award number and award size</h2>
+<table class="caption-top">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Three years after the award</th>
+<th style="text-align: right;">Employment</th>
+<th style="text-align: right;">Sales</th>
+<th style="text-align: right;">Tangible assets</th>
+<th style="text-align: right;">TFP index</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>First award</td>
+<td style="text-align: right;">0.24 (0.02)</td>
+<td style="text-align: right;">0.28 (0.02)</td>
+<td style="text-align: right;">0.54 (0.03)</td>
+<td style="text-align: right;">−0.08 (0.01)</td>
+</tr>
+<tr class="even">
+<td>Third or later award</td>
+<td style="text-align: right;">0.16 (0.02)</td>
+<td style="text-align: right;">0.17 (0.03)</td>
+<td style="text-align: right;">0.23 (0.03)</td>
+<td style="text-align: right;">−0.01 (0.02)</td>
+</tr>
+<tr class="odd">
+<td>Largest 25% of awards</td>
+<td style="text-align: right;">0.28 (0.02)</td>
+<td style="text-align: right;">0.31 (0.03)</td>
+<td style="text-align: right;">0.75 (0.03)</td>
+<td style="text-align: right;">−0.12 (0.02)</td>
+</tr>
+<tr class="even">
+<td>Smallest 25% of awards</td>
+<td style="text-align: right;">0.15 (0.02)</td>
+<td style="text-align: right;">0.16 (0.03)</td>
+<td style="text-align: right;">0.13 (0.02)</td>
+<td style="text-align: right;">0.00 (0.02)</td>
+</tr>
+</tbody>
+</table>
+<div class="pts sm">
+<ul>
+<li>Award number is a cell variable: each row has its own comparison firms.</li>
+<li>Award size: the award relative to the firm’s tangible assets at <em>g</em>−1.
+<ul>
+<li>only recipients are split, so the pattern is descriptive</li>
+</ul></li>
+</ul>
+</div>
+<p><span class="source">Note: the preferred model, three years after the award; standard errors in parentheses. Largest 25% of awards: above 33% of tangible assets; smallest 25%: below 6%.</span></p>
+<p><span class="more"><a href="#/byn">By award number</a> · <a href="#/dose">By award size and firm size</a> · <a href="#/repeat">Further awards</a> · Back to <a href="#/groups">Paths by industry group and cohort</a></span></p>
 </section>
 <section id="repeat" class="slide level2 center" data-visibility="uncounted">
 <h2>Recipients are more likely to receive further awards</h2>
@@ -2553,6 +2513,27 @@ Balázs Muraközy
 </tbody>
 </table>
 <p><span class="source">Note: firms with 10–249 employees; preferred cells and covariates; standard errors in parentheses.</span></p>
+<p><span class="more">Back to <a href="#/losers">Check 1</a></span></p>
+</section>
+<section id="losdist" class="slide level2 center" data-visibility="uncounted">
+<h2>Losers do slightly better than non-applicants</h2>
+<div class="split">
+<div class="pts sm">
+<ul>
+<li>Non-recipients of <em>g</em> in the recipients’ cells:
+<ul>
+<li>8.1% applied and lost</li>
+<li>71.0% did not apply</li>
+<li>20.9% applied, with another outcome</li>
+</ul></li>
+<li>Recipients are ahead of both at every percentile.</li>
+<li>Losers against non-applicants, mean change in employment: +0.06 (0.03).</li>
+<li>Losing more than 0.5 log points (39%): 12.4% and 13.7%. Recipients: 4.1%.</li>
+</ul>
+</div>
+<div class="stage" data-chart="losdist"></div>
+</div>
+<p><span class="source">Note: 3,943 recipient events, later awards included, no conditioning on later awards on either side. No covariates. Did not apply: no application in <em>g</em>−1 or <em>g</em>.</span></p>
 <p><span class="more">Back to <a href="#/losers">Check 1</a></span></p>
 </section>
 <section id="x-exit" class="slide level2 center" data-visibility="uncounted">
