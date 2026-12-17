@@ -1105,10 +1105,10 @@ Muraközy Balázs
 <h2>Kutatási kérdés és hozzájárulás</h2>
 <div class="pts">
 <ul>
-<li><strong>Kérdés.</strong> Nagyobbak lettek-e a cégek a támogatástól, és termelékenyebbek lettek-e?</li>
+<li><strong>Kérdés.</strong> Termelékenyebbek lettek-e a cégek a támogatástól, ahogy a programok célul tűzik ki? Nagyobbak lettek-e, ahogy az olcsóbb tőkétől várható?</li>
 <li><strong>Gazdaságpolitikai jelentőség.</strong>
 <ul>
-<li>Az új iparpolitika fő eszköze a vállalati támogatás.</li>
+<li>Uniós forrást lehet vállalati támogatásra költeni: a következő időszakokra tudni szeretnénk, megéri-e, és mi működik.</li>
 <li>Nagy programokról kevés az utólagos hatásvizsgálat.</li>
 <li>Magyarország uniós forrásait 2022 vége óta részben felfüggesztették.</li>
 </ul></li>
@@ -1125,7 +1125,7 @@ Muraközy Balázs
 <p><span class="more"><a href="#/x-refs">Hivatkozások</a></span></p>
 </section>
 <section id="segment" class="slide level2 center">
-<h2>Ma: ahol a támogatásnak a legjobban kellene működnie</h2>
+<h2>Ma: a programok, ahová a legtöbb pénz ment</h2>
 <div class="split even center-v">
 <div class="pts">
 <ul>
@@ -1153,6 +1153,31 @@ Muraközy Balázs
 </div>
 </div>
 <p><span class="more"><a href="#/x-samples">Más minták: minden ágazat, minden cégméret</a></span></p>
+</section>
+<section id="expect" class="slide level2 center">
+<h2>Mire számíthatunk az olcsóbb tőkétől?</h2>
+<div class="split even cols">
+<div class="pts sm">
+<p><span class="colhead">Egy standard vállalati modell</span></p>
+<ul>
+<li>A támogatás csökkenti a tőke költségét.</li>
+<li>Nő a tőke, az egy főre jutó tőke és a kibocsátás.</li>
+<li>A mért TFP csökken, hacsak a cég nem lesz termelékenyebb, vagy nem volt hitelkorlátja.</li>
+<li>Sok cég kapott egyszerre: más cégek veszíthetnek az inputpiacokon (általános egyensúly).</li>
+</ul>
+</div>
+<div class="pts sm">
+<p><span class="colhead">Gazdaságpolitika</span></p>
+<ul>
+<li>A programok kimondott célja: versenyképesség és termelékenység.</li>
+<li>Piaci kudarc: a tőketámogatás mellett a hitelkorlát a legtisztább érv.</li>
+<li>Az innovációs, klaszter- és szolgáltatástámogatás közvetlenebbül céloz externáliát.</li>
+<li>A tőketámogatásra ment a legtöbb pénz, ezért érdemes vizsgálni.</li>
+</ul>
+</div>
+</div>
+<p><span class="source">Keret: a tanulmány 4.1. alfejezete. A TFP-index a tőke költségarányának és a tőke használati költsége esésének szorzatával esik, változatlan technológia mellett.</span></p>
+<p><span class="more"><a href="#/mech-tfp">Miért nincs mért termelékenységi nyereség?</a></span></p>
 </section>
 <section id="outline" class="slide level2 center">
 <h2>Az előadás</h2>
@@ -1209,7 +1234,7 @@ Muraközy Balázs
 </ul>
 </div>
 <div class="card fragment">
-<p><span class="ct">Kimenetek</span> <span class="cs">log változás a támogatás előtti évhez képest</span></p>
+<p><span class="ct">Kimenetek</span> <span class="cs">a log változása a támogatás előtti évhez képest</span></p>
 <ul>
 <li>létszám, tárgyi eszközök, árbevétel</li>
 <li>TFP</li>
@@ -1278,69 +1303,96 @@ Muraközy Balázs
 <p><span class="more"><a href="#/design">Az összevetés vázlata</a> · <a href="#/repeat">További támogatások</a> · <a href="#/x-counts">Események és kontrollcégek eseményidő szerint</a></span></p>
 </section>
 <section id="challenges" class="slide level2 center">
-<h2>A modellnek öt dolgot kell megoldania</h2>
-<div class="claims">
-<ul>
-<li><strong>Összevetés a naptári éven belül</strong>
-<ul>
-<li>makrosokkok: a kontrollcégek árbevétele +0,02 2021-ben, −0,18 2020-ban</li>
-</ul></li>
-<li><strong>A támogatási előzmények rögzítése</strong>
-<ul>
-<li>ismételt nyerés: az események 71%-a egy cég második vagy későbbi támogatása</li>
-</ul></li>
-<li><strong>A támogatást előrejelző jellemzők rögzítése</strong>
-<ul>
-<li>cellák: ágazat, méretkategória, régió; 17 kovariáns <em>g</em>−1-ben</li>
-</ul></li>
-<li><strong>A növekedési szakaszra való szelekció kezelése</strong>
-<ul>
-<li>a támogatás előtti árbevétel-növekedés kovariáns; az előtrendeket ellenőrizzük</li>
-</ul></li>
-<li><strong>Következetesen meghatározott kontrollcsoport</strong>
-<ul>
-<li>nyertesek a következő támogatásukig; kontrollcégek támogatás nélkül <em>g</em>+<em>h</em>-ig</li>
-</ul></li>
-</ul>
-</div>
+<h2>Öt probléma, és mit kezd velük a modell</h2>
+<table class="caption-top">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Probléma</th>
+<th>Mit tesz a modell</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Az üzleti feltételek évről évre mások: a kontrollcégek árbevétele +0,02 2021-ben, −0,18 2020-ban</td>
+<td>összevetés a naptári éven belül</td>
+</tr>
+<tr class="even">
+<td>Ismételt nyerés: az események 71%-a egy cég második vagy későbbi támogatása</td>
+<td>a támogatás sorszáma a cellában</td>
+</tr>
+<tr class="odd">
+<td>A nyertesek mások: nagyobbak, korábban is nyertek</td>
+<td>cellák ágazat, méretkategória és régió szerint; 17 kovariáns <em>g</em>−1-ben</td>
+</tr>
+<tr class="even">
+<td>A nyertesek növekedési szakaszban pályáznak: árbevételük előtte évi 0,04 log ponttal gyorsabban nő</td>
+<td>a támogatás előtti növekedés kovariáns; az előtrendeket ellenőrizzük</td>
+</tr>
+<tr class="odd">
+<td>A későbbi támogatások a későbbi kimeneteket is alakítják</td>
+<td>nyertesek a következő támogatásukig; kontrollcégek támogatás nélkül <em>g</em>+<em>h</em>-ig</td>
+</tr>
+</tbody>
+</table>
 <div class="prose">
 <p><span class="q">Sok kis DiD, cellánként egy, majd ezek átlaga. Az alcsoportok hatása ugyanezen cellák átlaga.</span></p>
 </div>
-<p><span class="more"><a href="#/checks">Alternatív modellezési döntések és robusztusságvizsgálat</a> · <a href="#/pretrend">Támogatás előtti trendek</a> · <a href="#/x-threats">Azonosító feltevések és veszélyek</a></span></p>
+<p><span class="more"><a href="#/unsolved">Amit a modell nem old meg</a> · <a href="#/checks">Alternatív modellezési döntések és robusztusságvizsgálat</a> · <a href="#/pretrend">Támogatás előtti trendek</a></span></p>
+</section>
+<section id="unsolved" class="slide level2 center">
+<h2>Amit a modell nem old meg: a feltevések</h2>
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th>Probléma</th>
+<th>Feltevés</th>
+<th>Mit tudunk ellenőrizni</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A cégek akkor pályáznak, amikor van beruházási ötletük, amit mi nem látunk</td>
+<td>feltételes párhuzamos trendek</td>
+<td>vesztes pályázók (<a href="#/losers">1. ellenőrzés</a>); a támogatás előtti trendek</td>
+</tr>
+<tr class="even">
+<td>A cégek visszatartják a beruházást a következő felhívásig</td>
+<td>nincs anticipáció</td>
+<td>a támogatás előtti évek (<a href="#/pretrend">előtrendek</a>)</td>
+</tr>
+<tr class="odd">
+<td>A támogatás árbevételt, munkaerőt vagy inputot von el a versenytársaktól, akik a kontrollcégeink</td>
+<td>nincs interferencia (SUTVA)</td>
+<td>nem teszteljük; ekkor a különbség túlbecsüli a nettó hatást</td>
+</tr>
+<tr class="even">
+<td>A nyertesek a támogatás előtt gyorsabban nőnek, a kovariánsok által jósoltnál is</td>
+<td>feltételes párhuzamos trendek</td>
+<td><a href="#/bounds">korlátok</a> folytatódó előtrend mellett</td>
+</tr>
+</tbody>
+</table>
+<p><span class="source">Megjegyzés: a tanulmány 4.2. alfejezetének A1–A4 feltevései. Átterjedő hatás: Rotemberg (2019).</span></p>
+<p><span class="more"><a href="#/x-threats">Azonosító feltevések és veszélyek</a> · Vissza <a href="#/challenges">az öt problémához</a></span></p>
 </section>
 <section id="model" class="slide level2 center">
-<h2>Halmozott különbségek különbsége cellákon belül</h2>
+<h2>Halmozott DiD cellákon belül</h2>
 <div class="eq">Δ<i>Y</i><sub><i>jgh</i></sub> = <span class="sum">Σ</span><sub><i>k</i></sub> <i>β</i><sub><i>k</i></sub> <i>D</i><sub><i>jg</i></sub> 1[<i>h</i> = <i>k</i>] + <span class="sum">Σ</span><sub><i>k</i></sub> <i>X′</i><sub><i>j</i>, <i>g</i>−1</sub> <i>γ</i><sub><i>k</i></sub> 1[<i>h</i> = <i>k</i>] + <i>α</i><sub><i>c</i>(<i>j</i>,<i>g</i>), <i>h</i></sub> + <i>ε</i><sub><i>jgh</i></sub></div>
-<div class="split left520">
-<div>
-<div class="pts sm">
+<div class="pts">
 <ul>
-<li><strong>Egység</strong>: a <em>j</em> cég a <em>g</em> támogatási évben.</li>
-<li><strong>Cella</strong> <em>c</em>: év, ágazat, méretkategória, sorszám, régió.</li>
+<li><strong>Esemény</strong>: a <em>j</em> cég következő támogatása a <em>g</em> évben. Δ<em>Y</em>: a log változása <em>g</em>−1-től <em>g</em>+<em>h</em>-ig.</li>
+<li><strong>Cella</strong> <em>c</em>: év, ágazat, méretkategória, sorszám, régió. Cellánként egy DiD.</li>
+<li><strong>β</strong>: a cellák DiD-jeinek átlaga, nyertesekkel súlyozva. A <em>g</em>−1 évi <em>X</em> kovariánsok kiigazítják.</li>
+<li><strong>Kontrollcégek</strong>: nincs támogatásuk <em>g</em>+<em>h</em>-ig; a nyerteseket a következő támogatásukig követjük.</li>
+<li><strong>Ahol az összevetés nem biztosan tiszta</strong>: a kontrollcégek ugyanabban a cellában versenytársak, és az évekig támogatás nélküli cégek lehetnek a jó projekt nélküli cégek.</li>
 </ul>
 </div>
-<div class="pts sm fragment ts-step">
-<ul>
-<li>Δ<em>Y</em>: log változás <em>g</em>−1-től <em>g</em>+<em>h</em>-ig.</li>
-<li><strong>DiD minden cellában</strong>: nyertesek mínusz kontroll.</li>
-<li>Kontrollcégek és nyertesek: azonos összsúly.</li>
-</ul>
-</div>
-<div class="pts sm fragment ts-step">
-<ul>
-<li><strong>β</strong>: a cellák DiD-jeinek átlaga, nyertesekkel súlyozva.</li>
-</ul>
-</div>
-<div class="pts sm fragment ts-step">
-<ul>
-<li>A <em>g</em>−1 évi <em>X</em> <strong>kovariánsok</strong> kiigazítják β-t.</li>
-</ul>
-</div>
-</div>
-<div class="stage short" data-chart="twostep"></div>
-</div>
-<p><span class="source">Megjegyzés: 17 kovariáns <em>g</em>−1-ben: méret, TFP-index, árbevétel-növekedés <em>g</em>−3-tól <em>g</em>−1-ig, exportőr, külföldi tulajdon, támogatási óra, kor, régió. Súlyozott OLS, cégszinten klaszterezett standard hibák. Halmozott DiD: Cengiz és mtsai (2019), Wing és mtsai (2024); kezelési előzmények: Imai és mtsai (2023); lépcsőzetes időzítés: Callaway és Sant’Anna (2021), Goodman-Bacon (2021).</span></p>
-<p><span class="more"><a href="#/checks">Ellenőrzések</a> · <a href="#/x-threats">Azonosító feltevések és veszélyek</a> · <a href="#/x-refs">Hivatkozások</a></span></p>
+<p><span class="source">Megjegyzés: 17 kovariáns <em>g</em>−1-ben: méret, TFP-index, árbevétel-növekedés <em>g</em>−3-tól <em>g</em>−1-ig, exportőr, külföldi tulajdon, támogatási óra, kor, régió. Súlyozott OLS, cégszinten klaszterezett standard hibák. Halmozott DiD: Cengiz és mtsai (2019), Wing és mtsai (2024); kezelési előzmények: Imai és mtsai (2023).</span></p>
+<p><span class="more"><a href="#/unsolved">Amit a modell nem old meg</a> · <a href="#/nofuture">2. ellenőrzés: későbbi támogatások</a> · <a href="#/x-model">A két lépés ábrával</a> · <a href="#/x-refs">Hivatkozások</a></span></p>
 </section>
 <section id="fő-becslések" class="slide level2 divider center">
 <h2>2 · Fő becslések</h2>
@@ -1351,7 +1403,7 @@ Muraközy Balázs
 <div class="stage" data-chart="es-size" data-animate="once"></div>
 <p><span class="source">Megjegyzés: a nyertesek és a kontrollcégek különbsége (DiD) a támogatástól eltelt évek szerint, fő modell, bázisév −1. Sávok: 95%-os intervallum, cégszinten klaszterezett standard hibák. Forrás: támogatási adatbázis és KRTK cégpanel. Feldolgozóipar, 10–249 fő, 2012–2022-es támogatási évek; 7 770 esemény a támogatási évben, 2 730 három évvel később.</span></p>
 </div>
-<p><span class="more"><a href="#/samples3">Minden ágazat és minden cégméret</a></span></p>
+<p><span class="more"><a href="#/samples3">Más ágazatok és kisebb cégek</a></span></p>
 </section>
 <section id="productivity" class="slide level2 center">
 <h2>Nincs termelékenységi nyereség</h2>
@@ -1367,17 +1419,18 @@ Muraközy Balázs
 <div class="stage" data-chart="es-tfp"></div>
 </div>
 <p><span class="source">Megjegyzés: TFP-index = ln árbevétel − 0,7 ln létszám − 0,3 ln tárgyi eszköz. Egy főre: a tárgyi eszköz és az árbevétel osztva a létszámmal, logaritmusban. Fő modell, 95%-os intervallum. Forrás és minta: mint az előző dián.</span></p>
-<p><span class="more"><a href="#/x-tfp">A TFP három mérőszáma</a> · <a href="#/samples3">Minden ágazat és minden cégméret</a></span></p>
+<p><span class="more"><a href="#/x-tfp">A TFP három mérőszáma</a> · <a href="#/samples3">Más ágazatok és kisebb cégek</a></span></p>
 </section>
 <section id="relative" class="slide level2 center">
 <h2>A nyertesek és a kontrollcégek átlagos pályája</h2>
 <div class="split">
 <div class="pts sm">
 <ul>
-<li>Átlagos log változás a támogatás előtti évhez képest, csoportonként.</li>
+<li>A log átlagos változása a támogatás előtti évhez képest, csoportonként.</li>
 <li>Pontozott vonalak: a különbség (DiD) évente.</li>
 <li>Létszám és árbevétel: a kontrollcégek esnek, a nyertesek alig változnak.</li>
 <li>TFP-index: a nyertesek esnek, a kontrollcégek alig változnak.</li>
+<li>Az inputok, főként a tőke, gyorsabban nőnek, mint az árbevétel és a hozzáadott érték (egy főre, 3. év: tőke +0,19, hozzáadott érték −0,005). Ezt jósolja az olcsóbb tőke; nem kell hozzá romló vállalatvezetés.</li>
 <li>A támogatás előtt mindkét csoport nő.</li>
 </ul>
 </div>
@@ -1403,7 +1456,7 @@ Muraközy Balázs
 <div class="stage" data-chart="dist"></div>
 </div>
 <p><span class="source">Megjegyzés: a log létszám <em>g</em>−1 és <em>g</em>+3 közötti változásának percentilisei. A kontrollcégek a nyertesek celláira súlyozva, kovariánsok nélkül; standard hibák cégszintű bootstrapből. Forrás: támogatási adatbázis és KRTK cégpanel. 2 720 nyertes esemény <em>g</em>+3-ig követve.</span></p>
-<p><span class="more"><a href="#/x-riskset">Miért negatív a log változások átlaga</a> · <a href="#/pctgap">DiD percentilisenként</a></span></p>
+<p><span class="more"><a href="#/x-riskset">Miért negatív a log változásának átlaga</a> · <a href="#/pctgap">DiD percentilisenként</a></span></p>
 </section>
 <section id="meanmedian" class="slide level2 center">
 <h2>Az átlagnál mért DiD nagyjából kétszerese a mediánnál mértnek</h2>
@@ -1437,12 +1490,12 @@ Muraközy Balázs
 </div>
 </section>
 <section id="samples3" class="slide level2 center">
-<h2>A fő becslések három mintán</h2>
+<h2>A fő becslések három különálló mintán</h2>
 <div class="stack">
 <div class="stage tall" data-chart="samples3"></div>
-<p><span class="source">Megjegyzés: a fő modell mindegyik mintán, három évvel a támogatás után. Minden cég: legalább 1 fő és 1 millió Ft árbevétel a támogatás előtti évben, négy méretkategória a cellákban. Forrás: támogatási adatbázis és KRTK cégpanel.</span></p>
+<p><span class="source">Megjegyzés: fő modell. Méret: a támogatás előtti három év legnagyobb létszáma. 1–9 fő: emellett 1 millió Ft árbevétel <em>g</em>−1-ben. Forrás: támogatási adatbázis és KRTK cégpanel.</span></p>
 </div>
-<p><span class="more"><a href="#/x-samples">2012–2016-os kohorszok, hazai cégek, bármilyen méretű feldolgozóipar</a> · Vissza: <a href="#/larger">A nyertesek nagyobbak lesznek</a></span></p>
+<p><span class="more"><a href="#/x-samples">Tágabb minták, 2012–2016-os kohorszok, hazai cégek</a> · Vissza: <a href="#/larger">A nyertesek nagyobbak lesznek</a></span></p>
 </section>
 <section id="ellenőrzések-és-robusztusság" class="slide level2 divider center">
 <h2>3 · Ellenőrzések és robusztusság</h2>
@@ -1621,6 +1674,40 @@ Muraközy Balázs
 <div class="stage" data-chart="design"></div>
 </div>
 <p><span class="source">Megjegyzés: kétjegyű ágazat; 10–49 vagy 50–249 fő; 1., 2., 3+ támogatás; Közép-Magyarország vagy sem. Vázlat. Vissza: <a href="#/treatment">A célparaméter</a></span></p>
+</section>
+<section id="x-model" class="slide level2 center" data-visibility="uncounted">
+<h2>Halmozott különbségek különbsége: a két lépés</h2>
+<div class="eq">Δ<i>Y</i><sub><i>jgh</i></sub> = <span class="sum">Σ</span><sub><i>k</i></sub> <i>β</i><sub><i>k</i></sub> <i>D</i><sub><i>jg</i></sub> 1[<i>h</i> = <i>k</i>] + <span class="sum">Σ</span><sub><i>k</i></sub> <i>X′</i><sub><i>j</i>, <i>g</i>−1</sub> <i>γ</i><sub><i>k</i></sub> 1[<i>h</i> = <i>k</i>] + <i>α</i><sub><i>c</i>(<i>j</i>,<i>g</i>), <i>h</i></sub> + <i>ε</i><sub><i>jgh</i></sub></div>
+<div class="split left520">
+<div>
+<div class="pts sm">
+<ul>
+<li><strong>Egység</strong>: a <em>j</em> cég a <em>g</em> támogatási évben.</li>
+<li><strong>Cella</strong> <em>c</em>: év, ágazat, méretkategória, sorszám, régió.</li>
+</ul>
+</div>
+<div class="pts sm fragment ts-step">
+<ul>
+<li>Δ<em>Y</em>: a log változása <em>g</em>−1-től <em>g</em>+<em>h</em>-ig.</li>
+<li><strong>DiD minden cellában</strong>: nyertesek mínusz kontroll.</li>
+<li>Kontrollcégek és nyertesek: azonos összsúly.</li>
+</ul>
+</div>
+<div class="pts sm fragment ts-step">
+<ul>
+<li><strong>β</strong>: a cellák DiD-jeinek átlaga, nyertesekkel súlyozva.</li>
+</ul>
+</div>
+<div class="pts sm fragment ts-step">
+<ul>
+<li>A <em>g</em>−1 évi <em>X</em> <strong>kovariánsok</strong> kiigazítják β-t.</li>
+</ul>
+</div>
+</div>
+<div class="stage short" data-chart="twostep"></div>
+</div>
+<p><span class="source">Megjegyzés: 17 kovariáns <em>g</em>−1-ben: méret, TFP-index, árbevétel-növekedés <em>g</em>−3-tól <em>g</em>−1-ig, exportőr, külföldi tulajdon, támogatási óra, kor, régió. Súlyozott OLS, cégszinten klaszterezett standard hibák. Halmozott DiD: Cengiz és mtsai (2019), Wing és mtsai (2024); kezelési előzmények: Imai és mtsai (2023); lépcsőzetes időzítés: Callaway és Sant’Anna (2021), Goodman-Bacon (2021).</span></p>
+<p><span class="more"><a href="#/checks">Ellenőrzések</a> · <a href="#/x-threats">Azonosító feltevések és veszélyek</a> · Vissza <a href="#/model">a modellhez</a></span></p>
 </section>
 <section id="placebo" class="slide level2 center" data-visibility="uncounted">
 <h2>Placebo a nem nyerteseken</h2>
@@ -2199,7 +2286,7 @@ Muraközy Balázs
 <p><span class="more">Vissza: <a href="#/data">Adatok és források</a> · <a href="#/productivity">Nincs termelékenységi nyereség</a></span></p>
 </section>
 <section id="x-riskset" class="slide level2 center" data-visibility="uncounted">
-<h2>Miért negatív a log változások átlaga</h2>
+<h2>Miért negatív a log változásának átlaga</h2>
 <table class="caption-top">
 <colgroup>
 <col style="width: 85%">
@@ -2213,11 +2300,11 @@ Muraközy Balázs
 </thead>
 <tbody>
 <tr class="odd">
-<td>Kockázati halmaz: log változások átlaga, túlélők</td>
+<td>Kockázati halmaz: a log változásának átlaga, túlélők</td>
 <td style="text-align: right;">−0,121</td>
 </tr>
 <tr class="even">
-<td>Kockázati halmaz: log változások mediánja, túlélők</td>
+<td>Kockázati halmaz: a log változásának mediánja, túlélők</td>
 <td style="text-align: right;">0,000</td>
 </tr>
 <tr class="odd">
@@ -2229,11 +2316,11 @@ Muraközy Balázs
 <td style="text-align: right;">−0,020</td>
 </tr>
 <tr class="odd">
-<td>Log változások átlaga, 10–19 fő <em>g</em>−1-ben</td>
+<td>A log változásának átlaga, 10–19 fő <em>g</em>−1-ben</td>
 <td style="text-align: right;">−0,146</td>
 </tr>
 <tr class="even">
-<td>Log változások átlaga, 100–249 fő <em>g</em>−1-ben</td>
+<td>A log változásának átlaga, 100–249 fő <em>g</em>−1-ben</td>
 <td style="text-align: right;">−0,027</td>
 </tr>
 <tr class="odd">
@@ -2579,7 +2666,7 @@ Muraközy Balázs
 <li>Csak a 2012–2016-os kohorszok, így minden ablak 2019-ig lezárul: árbevétel 0,26, TFP-index −0,06. Csak hazai cégek: a fő mintától 0,01-en belül.</li>
 </ul>
 </div>
-<p><span class="more">Vissza: <a href="#/segment">Ma: ahol a támogatásnak a legjobban kellene működnie</a> · <a href="#/samples3">A fő becslések három mintán</a></span></p>
+<p><span class="more">Vissza: <a href="#/segment">Ma: a programok, ahová a legtöbb pénz ment</a> · <a href="#/samples3">A fő becslések három különálló mintán</a></span></p>
 
 </section>
     </div>
@@ -7154,15 +7241,33 @@ window.LIB.DATA = {
     "label": "Manufacturing, 10–249 employees",
     "sub": "the main sample",
     "h": [
+     -4,
+     -3,
+     -2,
      -1,
+     0,
+     1,
+     2,
      3
     ],
     "rec": [
+     -0.412,
+     -0.272,
+     -0.128,
      0.0,
+     0.191,
+     0.286,
+     0.23,
      0.154
     ],
     "comp": [
+     -0.363,
+     -0.244,
+     -0.11,
      0.0,
+     -0.02,
+     -0.09,
+     -0.176,
      -0.243
     ],
     "est": 0.398,
@@ -7174,52 +7279,88 @@ window.LIB.DATA = {
     "controls": 28199
    },
    {
-    "key": "econ",
-    "label": "All industries, 10–249 employees",
+    "key": "nonman",
+    "label": "Outside manufacturing, 10–249 employees",
     "sub": "the same size rule",
     "h": [
+     -4,
+     -3,
+     -2,
      -1,
+     0,
+     1,
+     2,
      3
     ],
     "rec": [
+     -0.508,
+     -0.333,
+     -0.151,
      0.0,
-     0.211
+     0.207,
+     0.309,
+     0.266,
+     0.237
     ],
     "comp": [
+     -0.447,
+     -0.291,
+     -0.125,
      0.0,
-     -0.193
+     -0.027,
+     -0.089,
+     -0.149,
+     -0.17
     ],
-    "est": 0.404,
-    "se": 0.011,
-    "rec3": 0.211,
-    "comp3": -0.193,
-    "comp3_matched": -0.159,
-    "events": 8697,
-    "controls": 159948
+    "est": 0.408,
+    "se": 0.014,
+    "rec3": 0.237,
+    "comp3": -0.17,
+    "comp3_matched": -0.131,
+    "events": 5968,
+    "controls": 131749
    },
    {
-    "key": "all",
-    "label": "All industries, all firms",
-    "sub": "1+ employees, HUF 1m+ sales",
+    "key": "micro",
+    "label": "Manufacturing, 1–9 employees",
+    "sub": "smaller firms",
     "h": [
+     -4,
+     -3,
+     -2,
      -1,
+     0,
+     1,
+     2,
      3
     ],
     "rec": [
+     -0.587,
+     -0.424,
+     -0.199,
      0.0,
-     0.516
+     0.47,
+     0.629,
+     0.641,
+     0.676
     ],
     "comp": [
+     -0.523,
+     -0.358,
+     -0.181,
      0.0,
-     -0.191
+     -0.11,
+     -0.221,
+     -0.265,
+     -0.275
     ],
-    "est": 0.707,
-    "se": 0.009,
-    "rec3": 0.516,
-    "comp3": -0.191,
-    "comp3_matched": -0.111,
-    "events": 16951,
-    "controls": 952690
+    "est": 0.951,
+    "se": 0.032,
+    "rec3": 0.676,
+    "comp3": -0.275,
+    "comp3_matched": -0.195,
+    "events": 1164,
+    "controls": 64401
    }
   ],
   "lemp": [
@@ -7228,15 +7369,33 @@ window.LIB.DATA = {
     "label": "Manufacturing, 10–249 employees",
     "sub": "the main sample",
     "h": [
+     -4,
+     -3,
+     -2,
      -1,
+     0,
+     1,
+     2,
      3
     ],
     "rec": [
+     -0.186,
+     -0.122,
+     -0.056,
      0.0,
+     0.04,
+     0.062,
+     0.048,
      0.017
     ],
     "comp": [
+     -0.159,
+     -0.106,
+     -0.042,
      0.0,
+     -0.023,
+     -0.061,
+     -0.119,
      -0.186
     ],
     "est": 0.203,
@@ -7248,52 +7407,88 @@ window.LIB.DATA = {
     "controls": 28009
    },
    {
-    "key": "econ",
-    "label": "All industries, 10–249 employees",
+    "key": "nonman",
+    "label": "Outside manufacturing, 10–249 employees",
     "sub": "the same size rule",
     "h": [
+     -4,
+     -3,
+     -2,
      -1,
+     0,
+     1,
+     2,
      3
     ],
     "rec": [
+     -0.249,
+     -0.141,
+     -0.051,
      0.0,
-     0.019
+     0.036,
+     0.062,
+     0.052,
+     0.02
     ],
     "comp": [
+     -0.214,
+     -0.122,
+     -0.038,
      0.0,
-     -0.194
+     -0.044,
+     -0.088,
+     -0.137,
+     -0.197
     ],
-    "est": 0.213,
-    "se": 0.006,
-    "rec3": 0.019,
-    "comp3": -0.194,
-    "comp3_matched": -0.213,
-    "events": 8684,
-    "controls": 159890
+    "est": 0.217,
+    "se": 0.008,
+    "rec3": 0.02,
+    "comp3": -0.197,
+    "comp3_matched": -0.219,
+    "events": 5964,
+    "controls": 131881
    },
    {
-    "key": "all",
-    "label": "All industries, all firms",
-    "sub": "1+ employees, HUF 1m+ sales",
+    "key": "micro",
+    "label": "Manufacturing, 1–9 employees",
+    "sub": "smaller firms",
     "h": [
+     -4,
+     -3,
+     -2,
      -1,
+     0,
+     1,
+     2,
      3
     ],
     "rec": [
+     -0.155,
+     -0.129,
+     -0.065,
      0.0,
-     0.109
+     0.111,
+     0.159,
+     0.192,
+     0.198
     ],
     "comp": [
+     -0.141,
+     -0.122,
+     -0.057,
      0.0,
-     -0.111
+     0.004,
+     -0.012,
+     -0.042,
+     -0.047
     ],
-    "est": 0.22,
-    "se": 0.005,
-    "rec3": 0.109,
-    "comp3": -0.111,
-    "comp3_matched": -0.118,
-    "events": 16832,
-    "controls": 947645
+    "est": 0.245,
+    "se": 0.017,
+    "rec3": 0.198,
+    "comp3": -0.047,
+    "comp3_matched": -0.055,
+    "events": 1157,
+    "controls": 63158
    }
   ],
   "lsales": [
@@ -7302,15 +7497,33 @@ window.LIB.DATA = {
     "label": "Manufacturing, 10–249 employees",
     "sub": "the main sample",
     "h": [
+     -4,
+     -3,
+     -2,
      -1,
+     0,
+     1,
+     2,
      3
     ],
     "rec": [
+     -0.274,
+     -0.178,
+     -0.073,
      0.0,
+     0.044,
+     0.066,
+     0.047,
      -0.0
     ],
     "comp": [
+     -0.233,
+     -0.178,
+     -0.067,
      0.0,
+     -0.029,
+     -0.07,
+     -0.143,
      -0.231
     ],
     "est": 0.23,
@@ -7322,52 +7535,88 @@ window.LIB.DATA = {
     "controls": 28177
    },
    {
-    "key": "econ",
-    "label": "All industries, 10–249 employees",
+    "key": "nonman",
+    "label": "Outside manufacturing, 10–249 employees",
     "sub": "the same size rule",
     "h": [
+     -4,
+     -3,
+     -2,
      -1,
+     0,
+     1,
+     2,
      3
     ],
     "rec": [
+     -0.327,
+     -0.172,
+     -0.034,
      0.0,
-     0.006
+     0.056,
+     0.102,
+     0.092,
+     0.008
     ],
     "comp": [
+     -0.284,
+     -0.172,
+     -0.044,
      0.0,
-     -0.232
+     -0.04,
+     -0.065,
+     -0.124,
+     -0.233
     ],
-    "est": 0.238,
-    "se": 0.009,
-    "rec3": 0.006,
-    "comp3": -0.232,
-    "comp3_matched": -0.234,
-    "events": 8704,
-    "controls": 160863
+    "est": 0.241,
+    "se": 0.011,
+    "rec3": 0.008,
+    "comp3": -0.233,
+    "comp3_matched": -0.233,
+    "events": 5974,
+    "controls": 132686
    },
    {
-    "key": "all",
-    "label": "All industries, all firms",
-    "sub": "1+ employees, HUF 1m+ sales",
+    "key": "micro",
+    "label": "Manufacturing, 1–9 employees",
+    "sub": "smaller firms",
     "h": [
+     -4,
+     -3,
+     -2,
      -1,
+     0,
+     1,
+     2,
      3
     ],
     "rec": [
+     -0.402,
+     -0.287,
+     -0.095,
      0.0,
-     0.06
+     0.087,
+     0.091,
+     0.124,
+     0.104
     ],
     "comp": [
+     -0.345,
+     -0.287,
+     -0.118,
      0.0,
-     -0.202
+     -0.061,
+     -0.129,
+     -0.156,
+     -0.188
     ],
-    "est": 0.262,
-    "se": 0.007,
-    "rec3": 0.06,
-    "comp3": -0.202,
-    "comp3_matched": -0.178,
-    "events": 16929,
-    "controls": 1000415
+    "est": 0.292,
+    "se": 0.024,
+    "rec3": 0.104,
+    "comp3": -0.188,
+    "comp3_matched": -0.156,
+    "events": 1158,
+    "controls": 66400
    }
   ],
   "tfp": [
@@ -7376,15 +7625,33 @@ window.LIB.DATA = {
     "label": "Manufacturing, 10–249 employees",
     "sub": "the main sample",
     "h": [
+     -4,
+     -3,
+     -2,
      -1,
+     0,
+     1,
+     2,
      3
     ],
     "rec": [
+     0.003,
      0.0,
+     0.007,
+     0.0,
+     -0.041,
+     -0.063,
+     -0.049,
      -0.047
     ],
     "comp": [
+     0.003,
+     -0.019,
+     -0.003,
      0.0,
+     -0.001,
+     0.014,
+     0.018,
      0.002
     ],
     "est": -0.049,
@@ -7396,52 +7663,88 @@ window.LIB.DATA = {
     "controls": 27169
    },
    {
-    "key": "econ",
-    "label": "All industries, 10–249 employees",
+    "key": "nonman",
+    "label": "Outside manufacturing, 10–249 employees",
     "sub": "the same size rule",
     "h": [
+     -4,
+     -3,
+     -2,
      -1,
+     0,
+     1,
+     2,
      3
     ],
     "rec": [
+     0.032,
+     0.047,
+     0.05,
      0.0,
-     -0.062
+     -0.03,
+     -0.031,
+     -0.019,
+     -0.068
     ],
     "comp": [
+     0.029,
+     0.023,
+     0.024,
      0.0,
-     -0.013
+     0.007,
+     0.038,
+     0.039,
+     -0.019
     ],
     "est": -0.049,
-    "se": 0.006,
-    "rec3": -0.062,
-    "comp3": -0.013,
-    "comp3_matched": -0.007,
-    "events": 8625,
-    "controls": 154621
+    "se": 0.008,
+    "rec3": -0.068,
+    "comp3": -0.019,
+    "comp3_matched": -0.013,
+    "events": 5919,
+    "controls": 127452
    },
    {
-    "key": "all",
-    "label": "All industries, all firms",
-    "sub": "1+ employees, HUF 1m+ sales",
+    "key": "micro",
+    "label": "Manufacturing, 1–9 employees",
+    "sub": "smaller firms",
     "h": [
+     -4,
+     -3,
+     -2,
      -1,
+     0,
+     1,
+     2,
      3
     ],
     "rec": [
+     -0.036,
+     -0.008,
+     0.025,
      0.0,
-     -0.156
+     -0.13,
+     -0.207,
+     -0.195,
+     -0.221
     ],
     "comp": [
+     -0.018,
+     -0.031,
+     -0.011,
      0.0,
-     -0.021
+     -0.017,
+     -0.027,
+     -0.011,
+     -0.028
     ],
-    "est": -0.135,
-    "se": 0.006,
-    "rec3": -0.156,
-    "comp3": -0.021,
-    "comp3_matched": -0.01,
-    "events": 16675,
-    "controls": 859822
+    "est": -0.193,
+    "se": 0.02,
+    "rec3": -0.221,
+    "comp3": -0.028,
+    "comp3_matched": 0.002,
+    "events": 1145,
+    "controls": 57807
    }
   ]
  }
@@ -7475,7 +7778,7 @@ window.LIB.DATA = {
  *   nofuture   check 1: the range of five estimates and the preferred one, by outcome (v0.11)
  *   groups     means of recipients and comparison firms, and the gap, by technology intensity and award cohort
  *   losdist    recipients, firms that applied and lost, firms that did not apply
- *   samples3   recipients, comparison firms and the gap at +3 in three samples
+ *   samples3   recipients, comparison firms and the gap at +3 in three separate samples
  */
 (function () {
   'use strict';
@@ -8062,7 +8365,7 @@ window.LIB.DATA = {
     };
 
     // ---------------------------------------------------------------------
-    // samples3: recipients, comparison firms and the gap at +3 in three samples
+    // samples3: recipients, comparison firms and the gap at +3 in three separate samples
     // (samples3.py). Faint paths lead to the two means at +3; one scale per outcome.
     // ---------------------------------------------------------------------
     CH.samples3 = (el) => {
@@ -8451,6 +8754,7 @@ window.LIB.DATA = {
     'Linear pre-award trend continued (M = {0})': 'Folytatódó előtrend (M = {0})',
     'Low technology': 'Alacsony technológia',
     'Manufacturing, {0}–{1} employees': 'Feldolgozóipar, {0}–{1} fő',
+    'Outside manufacturing, {0}–{1} employees': 'Feldolgozóiparon kívül, {0}–{1} fő',
     'Mean levels, exit as zero (Poisson)': 'Átlagos szintek, kilépés nullaként (Poisson)',
     'Medium-high, high technology': 'Közepesen magas és magas technológia',
     'Medium-low technology': 'Közepesen alacsony technológia',
@@ -8480,13 +8784,13 @@ window.LIB.DATA = {
     'cell {0} · {1} · food · {2}–{3} · first award': '{0}. cella · {1} · élelmiszer · {2}–{3} fő · első támogatás',
     'cell {0} · {1} · machinery · {2}–{3} · second award': '{0}. cella · {1} · gépgyártás · {2}–{3} fő · második támogatás',
     'cell {0} · {1} · metals · {2}–{3} · first award': '{0}. cella · {1} · fémipar · {2}–{3} fő · első támogatás',
-    'change in logs, year {0} to {1}': 'log változás, {0}. évtől {1}. évig',
+    'change in logs, year {0} to {1}': 'a log változása, {0}. évtől {1}. évig',
     'cohort': 'kohorsz',
     'comparison': 'kontroll',
     'comparison firms': 'kontrollcégek',
     'covariates X at g{0}: size, TFP, growth, …': 'X kovariánsok g{0}-ben: méret, TFP, növekedés, …',
     'did not apply': 'nem pályázott',
-    'dot height: change in logs,': 'pont magassága: log változás,',
+    'dot height: change in logs,': 'pont magassága: a log változása,',
     'dotted: DiD': 'pontozott: DiD',
     'dotted: gap (DiD)': 'pontozott: különbség (DiD)',
     'each dot: one firm in award year g': 'minden pont egy cég a g támogatási évben',
@@ -8508,17 +8812,17 @@ window.LIB.DATA = {
     'gap₃': 'különbség₃',
     'gap₃ · {0} recipients': 'különbség₃ · {0} nyertes',
     'g{0} to g+h': 'g{0}-től g+h-ig',
-    'illustration · change in logs from year {0}': 'illusztráció · log változás a {0}. évhez képest',
+    'illustration · change in logs from year {0}': 'illusztráció · a log változása a {0}. évhez képest',
     'illustration · height of a factory: sales': 'illusztráció · a gyár magassága: árbevétel',
     'intensity': 'intenzitás',
     'log points, three years after the award': 'log pont, három évvel a támogatás után',
     'mean': 'átlag',
     'mean DiD {0} ({1})': 'átlagos DiD: {0} ({1})',
-    'mean change in logs from year {0}': 'átlagos log változás a {0}. évhez képest',
+    'mean change in logs from year {0}': 'a log átlagos változása a {0}. évhez képest',
     'median': 'medián',
     'no award': 'nincs támogatás',
     'not used': 'nem használjuk',
-    'percentile of the change in logs, year {0} to {1}': 'a log változás percentilise, {0}. évtől {1}. évig',
+    'percentile of the change in logs, year {0} to {1}': 'a log változásának percentilise, {0}. évtől {1}. évig',
     'percentile of the change, year {0} to {1}': 'a változás percentilise, {0}. évtől {1}. évig',
     'preferred': 'fő becslés',
     'preferred {0}': 'fő becslés: {0}',
@@ -8531,13 +8835,14 @@ window.LIB.DATA = {
     'second': 'második',
     'the lower tail': 'az alsó szél',
     'the main sample · {0} events at {1}': 'fő minta · {0} esemény, {1}. év',
+    'smaller firms · {0} events at {1}': 'kisebb cégek · {0} esemény, {1}. év',
     'the mean DiD split by rank in the distribution': 'az átlagos DiD felbontása az eloszlás szerint',
     'the same size rule · {0} events at {1}': 'ugyanaz a méretszabály · {0} esemény, {1}. év',
     'third or later': 'harmadik vagy későbbi',
     'three years after': 'három évvel később',
     'top {0}%': 'felső {0}%',
     'trend may bend by {0} a year': 'a trend évente {0}-et hajolhat',
-    'vertical axis: mean change in logs from the year before the award': 'függőleges tengely: átlagos log változás a támogatás előtti évhez képest',
+    'vertical axis: mean change in logs from the year before the award': 'függőleges tengely: a log átlagos változása a támogatás előtti évhez képest',
     'year': 'év',
     'year before': 'előző év',
     'year g': 'g év',
@@ -8606,47 +8911,26 @@ window.LIB.DATA = {
 </script>
 
     <!-- Ministry of Finance support statement, PM-KRTK contract point 6.5 (Hungarian or English text by page language, subsidies/pm-input/pm-disclaimer.txt). Added to the title slide, with a link to the other language. -->
-
     <script>
-
     document.addEventListener('DOMContentLoaded', () => {
-
       const t = document.getElementById('title-slide');
-
       if (!t) return;
-
       const p = document.createElement('p');
-
       p.className = 'statement';
-
       const hu = /^hu/.test(document.documentElement.lang || '');
-
       p.textContent = hu
-
-        ? 'Ez a tanulmány a Pénzügyminisztérium támogatásával készült. A tanulmányban kifejtett nézetek kizárólag a szerzők nézetei, és nem feltétlenül tükrözik a Pénzügyminisztérium álláspontját. Diák v0.15.'
-
-        : 'This study was supported by the Hungarian Ministry of Finance. The views expressed in this paper are solely those of the authors and do not necessarily reflect the views of the Hungarian Ministry of Finance. Slides v0.15.';
-
+        ? 'Ez a tanulmány a Pénzügyminisztérium támogatásával készült. A tanulmányban kifejtett nézetek kizárólag a szerzők nézetei, és nem feltétlenül tükrözik a Pénzügyminisztérium álláspontját. Diák v0.16.'
+        : 'This study was supported by the Hungarian Ministry of Finance. The views expressed in this paper are solely those of the authors and do not necessarily reflect the views of the Hungarian Ministry of Finance. Slides v0.16.';
       t.appendChild(p);
-
       // link to the other language: public site has en/ and hu/ folders, the repo has index.html and index-hu.html
-
       const a = document.createElement('a');
-
       a.className = 'langswitch';
-
       const site = /\/(en|hu)\/(index\.html)?$/.test(location.pathname);
-
       a.href = site ? (hu ? '../en/' : '../hu/') : (hu ? 'index.html' : 'index-hu.html');
-
       a.textContent = hu ? 'English version' : 'Magyar változat';
-
       t.appendChild(a);
-
     });
-
     </script>
-
     <script id="quarto-html-after-body" type="application/javascript">
       window.document.addEventListener("DOMContentLoaded", function (event) {
         const tabsets =  window.document.querySelectorAll(".panel-tabset-tabby")

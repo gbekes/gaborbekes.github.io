@@ -1105,10 +1105,10 @@ Balázs Muraközy
 <h2>Research question and contribution</h2>
 <div class="pts">
 <ul>
-<li><strong>Question.</strong> Did the awards make firms larger, and did they make them more productive?</li>
+<li><strong>Question.</strong> Did the awards make firms more productive, the programmes’ stated aim? Did they make firms larger, as cheaper capital should?</li>
 <li><strong>Policy interest.</strong>
 <ul>
-<li>Subsidies to firms are the main instrument of the new industrial policy.</li>
+<li>EU funds can be spent on firm subsidies: for the next periods, we want to know whether this pays off and what works.</li>
 <li>There is little ex post evidence on large programmes.</li>
 <li>EU funds to Hungary have been partly suspended since the end of 2022.</li>
 </ul></li>
@@ -1125,7 +1125,7 @@ Balázs Muraközy
 <p><span class="more"><a href="#/x-refs">References</a></span></p>
 </section>
 <section id="segment" class="slide level2 center">
-<h2>Today: where the subsidies should work best</h2>
+<h2>Today: the programmes where most of the money went</h2>
 <div class="split even center-v">
 <div class="pts">
 <ul>
@@ -1153,6 +1153,31 @@ Balázs Muraközy
 </div>
 </div>
 <p><span class="more"><a href="#/x-samples">Other samples: all industries, all firm sizes</a></span></p>
+</section>
+<section id="expect" class="slide level2 center">
+<h2>What to expect from cheaper capital</h2>
+<div class="split even cols">
+<div class="pts sm">
+<p><span class="colhead">A standard model of the firm</span></p>
+<ul>
+<li>A grant lowers the cost of capital.</li>
+<li>Capital, capital per worker and output rise.</li>
+<li>Measured TFP falls, unless the firm becomes more productive or was short of credit.</li>
+<li>Many firms got awards at once: other firms may lose on input markets (general equilibrium).</li>
+</ul>
+</div>
+<div class="pts sm">
+<p><span class="colhead">Policy</span></p>
+<ul>
+<li>The programmes’ stated aim: competitiveness and productivity.</li>
+<li>Market failure: a credit constraint is the clearest case for a capital grant.</li>
+<li>Innovation, cluster and service support target an externality more directly.</li>
+<li>Capital subsidies got the most money, hence worth studying.</li>
+</ul>
+</div>
+</div>
+<p><span class="source">Framework: paper Section 4.1. The TFP index falls by the capital share times the fall in the user cost of capital, with no change in technology.</span></p>
+<p><span class="more"><a href="#/mech-tfp">Why no measured productivity gain?</a></span></p>
 </section>
 <section id="outline" class="slide level2 center">
 <h2>This talk</h2>
@@ -1278,69 +1303,96 @@ Balázs Muraközy
 <p><span class="more"><a href="#/design">Schematic of the comparison</a> · <a href="#/repeat">Further awards</a> · <a href="#/x-counts">Events and comparison firms by event time</a></span></p>
 </section>
 <section id="challenges" class="slide level2 center">
-<h2>The model has to do five things</h2>
-<div class="claims">
-<ul>
-<li><strong>Compare within the calendar year</strong>
-<ul>
-<li>macro shocks: comparison firms’ sales +0.02 in 2021, −0.18 in 2020</li>
-</ul></li>
-<li><strong>Condition on award history</strong>
-<ul>
-<li>repeated wins: 71% of events are a firm’s second or later award</li>
-</ul></li>
-<li><strong>Condition on the traits that predict an award</strong>
-<ul>
-<li>cells: industry, size group, region; 17 covariates at <em>g</em>−1</li>
-</ul></li>
-<li><strong>Deal with selection on a growth phase</strong>
-<ul>
-<li>pre-award sales growth is a covariate; pre-trends are a check</li>
-</ul></li>
-<li><strong>Define the comparison group consistently</strong>
-<ul>
-<li>recipients until their next award; comparison firms with no award to <em>g</em>+<em>h</em></li>
-</ul></li>
-</ul>
-</div>
+<h2>Five problems and what the design does about them</h2>
+<table class="caption-top">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Problem</th>
+<th>What the design does</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Business conditions differ by year: comparison firms’ sales +0.02 in 2021, −0.18 in 2020</td>
+<td>compare within the calendar year</td>
+</tr>
+<tr class="even">
+<td>Repeat winners: 71% of events are a firm’s second or later award</td>
+<td>award number in the cell</td>
+</tr>
+<tr class="odd">
+<td>Recipients differ: larger, with a track record</td>
+<td>cells by industry, size group, region; 17 covariates at <em>g</em>−1</td>
+</tr>
+<tr class="even">
+<td>Recipients apply in a growth phase: sales 0.04 log points a year faster before</td>
+<td>pre-award growth as a covariate; pre-trends as a check</td>
+</tr>
+<tr class="odd">
+<td>Later awards change later outcomes</td>
+<td>recipients until their next award; comparison firms with no award to <em>g</em>+<em>h</em></td>
+</tr>
+</tbody>
+</table>
 <div class="prose">
 <p><span class="q">Many small DiDs, one in each cell, then their average. Subgroup effects are averages over the same cells.</span></p>
 </div>
-<p><span class="more"><a href="#/checks">Alternative modelling choices and robustness checks</a> · <a href="#/pretrend">Pre-award trends</a> · <a href="#/x-threats">Identifying assumptions and threats</a></span></p>
+<p><span class="more"><a href="#/unsolved">What the design does not solve</a> · <a href="#/checks">Alternative modelling choices and robustness checks</a> · <a href="#/pretrend">Pre-award trends</a></span></p>
+</section>
+<section id="unsolved" class="slide level2 center">
+<h2>What the design does not solve: the assumptions</h2>
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th>Problem</th>
+<th>Assumption</th>
+<th>What we can check</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Firms apply when they have an investment idea we do not see</td>
+<td>conditional parallel trends</td>
+<td>firms that applied and lost (<a href="#/losers">Check 1</a>); pre-award trends</td>
+</tr>
+<tr class="even">
+<td>Firms hold back investment until a call opens</td>
+<td>no anticipation</td>
+<td>the pre-award years (<a href="#/pretrend">pre-trends</a>)</td>
+</tr>
+<tr class="odd">
+<td>Awards pull sales, workers or inputs from competitors, our comparison firms</td>
+<td>no interference (SUTVA)</td>
+<td>not tested; the gap then overstates the net effect</td>
+</tr>
+<tr class="even">
+<td>Recipients grow faster before the award, also beyond what covariates predict</td>
+<td>conditional parallel trends</td>
+<td><a href="#/bounds">bounds</a> for a continued pre-trend</td>
+</tr>
+</tbody>
+</table>
+<p><span class="source">Note: assumptions A1–A4 of paper Section 4.2. Spillover: Rotemberg (2019).</span></p>
+<p><span class="more"><a href="#/x-threats">Identifying assumptions and threats</a> · Back to <a href="#/challenges">the five problems</a></span></p>
 </section>
 <section id="model" class="slide level2 center">
-<h2>Stacked difference-in-differences within cells</h2>
+<h2>Stacked DiD within cells</h2>
 <div class="eq">Δ<i>Y</i><sub><i>jgh</i></sub> = <span class="sum">Σ</span><sub><i>k</i></sub> <i>β</i><sub><i>k</i></sub> <i>D</i><sub><i>jg</i></sub> 1[<i>h</i> = <i>k</i>] + <span class="sum">Σ</span><sub><i>k</i></sub> <i>X′</i><sub><i>j</i>, <i>g</i>−1</sub> <i>γ</i><sub><i>k</i></sub> 1[<i>h</i> = <i>k</i>] + <i>α</i><sub><i>c</i>(<i>j</i>,<i>g</i>), <i>h</i></sub> + <i>ε</i><sub><i>jgh</i></sub></div>
-<div class="split left520">
-<div>
-<div class="pts sm">
+<div class="pts">
 <ul>
-<li><strong>Unit</strong>: firm <em>j</em> in award year <em>g</em>.</li>
-<li><strong>Cell</strong> <em>c</em>: award year, industry, size group, award number, region.</li>
+<li><strong>Event</strong>: firm <em>j</em>’s next award in year <em>g</em>. Δ<em>Y</em>: change in logs from <em>g</em>−1 to <em>g</em>+<em>h</em>.</li>
+<li><strong>Cell</strong> <em>c</em>: award year, industry, size group, award number, region. One DiD in each cell.</li>
+<li><strong>β</strong>: average of the cell DiDs, weighted by recipients. Covariates <em>X</em> at <em>g</em>−1 adjust it.</li>
+<li><strong>Comparison firms</strong>: no award up to <em>g</em>+<em>h</em>; recipients are followed until their next award.</li>
+<li><strong>Where the comparison may not be clean</strong>: comparison firms are competitors in the same cell, and firms with no award for years may be firms with no good project.</li>
 </ul>
 </div>
-<div class="pts sm fragment ts-step">
-<ul>
-<li>Δ<em>Y</em>: change in logs, <em>g</em>−1 to <em>g</em>+<em>h</em>.</li>
-<li><strong>Cell DiD</strong>: recipients minus comparison firms.</li>
-<li>Comparison firms weigh as much as recipients.</li>
-</ul>
-</div>
-<div class="pts sm fragment ts-step">
-<ul>
-<li><strong>β</strong>: average of the cell DiDs, weighted by recipients.</li>
-</ul>
-</div>
-<div class="pts sm fragment ts-step">
-<ul>
-<li><strong>Covariates</strong> <em>X</em> at <em>g</em>−1 adjust β.</li>
-</ul>
-</div>
-</div>
-<div class="stage short" data-chart="twostep"></div>
-</div>
-<p><span class="source">Note: covariates <em>X</em> at <em>g</em>−1, 17 in all: size, TFP index, sales growth <em>g</em>−3 to <em>g</em>−1, exporter, foreign, award clock, age, region. Weighted least squares, standard errors clustered by firm. Stacked DiD: Cengiz et al. (2019), Wing et al. (2024); treatment history: Imai et al. (2023); staggered timing: Callaway and Sant’Anna (2021), Goodman-Bacon (2021).</span></p>
-<p><span class="more"><a href="#/checks">Checks</a> · <a href="#/x-threats">Identifying assumptions and threats</a> · <a href="#/x-refs">References</a></span></p>
+<p><span class="source">Note: 17 covariates at <em>g</em>−1: size, TFP index, sales growth <em>g</em>−3 to <em>g</em>−1, exporter, foreign, award clock, age, region. Weighted least squares, standard errors clustered by firm. Stacked DiD: Cengiz et al. (2019), Wing et al. (2024); treatment history: Imai et al. (2023).</span></p>
+<p><span class="more"><a href="#/unsolved">What the design does not solve</a> · <a href="#/nofuture">Check 2: later awards</a> · <a href="#/x-model">The two steps, with a chart</a> · <a href="#/x-refs">References</a></span></p>
 </section>
 <section id="main-estimates" class="slide level2 divider center">
 <h2>2 · Main estimates</h2>
@@ -1351,7 +1403,7 @@ Balázs Muraközy
 <div class="stage" data-chart="es-size" data-animate="once"></div>
 <p><span class="source">Note: gap (DiD) between recipients and comparison firms by year from the award, preferred model, base year −1. Shaded: 95% interval, standard errors clustered by firm. Source: award register and KRTK firm panel. Manufacturing, 10–249 employees, award years 2012–2022; 7,770 events in the award year, 2,730 three years on.</span></p>
 </div>
-<p><span class="more"><a href="#/samples3">All industries and all firm sizes</a></span></p>
+<p><span class="more"><a href="#/samples3">Other industries and smaller firms</a></span></p>
 </section>
 <section id="productivity" class="slide level2 center">
 <h2>No gain in productivity</h2>
@@ -1367,7 +1419,7 @@ Balázs Muraközy
 <div class="stage" data-chart="es-tfp"></div>
 </div>
 <p><span class="source">Note: TFP index = ln sales − 0.7 ln employment − 0.3 ln tangible assets. Per worker: tangible assets and sales divided by employment, in logs. Preferred model, 95% interval. Source and sample: as on the previous slide.</span></p>
-<p><span class="more"><a href="#/x-tfp">Three measures of TFP</a> · <a href="#/samples3">All industries and all firm sizes</a></span></p>
+<p><span class="more"><a href="#/x-tfp">Three measures of TFP</a> · <a href="#/samples3">Other industries and smaller firms</a></span></p>
 </section>
 <section id="relative" class="slide level2 center">
 <h2>Mean paths of recipients and comparison firms</h2>
@@ -1378,6 +1430,7 @@ Balázs Muraközy
 <li>Dotted lines: the gap (DiD) in each year.</li>
 <li>Employment and sales: comparison firms fall, recipients change little.</li>
 <li>TFP index: recipients fall, comparison firms change little.</li>
+<li>Inputs, mainly capital, grow faster than sales and value added: capital per worker +0.19, value added per worker −0.005 in year three. Cheaper capital predicts this; it needs no fall in management quality.</li>
 <li>Both groups grow before the award.</li>
 </ul>
 </div>
@@ -1437,12 +1490,12 @@ Balázs Muraközy
 </div>
 </section>
 <section id="samples3" class="slide level2 center">
-<h2>The main estimates in three samples</h2>
+<h2>The main estimates in three separate samples</h2>
 <div class="stack">
 <div class="stage tall" data-chart="samples3"></div>
-<p><span class="source">Note: the preferred model in each sample, three years after the award. All firms: at least 1 employee and HUF 1 million of sales in the year before the award, four size groups in the cells. Source: award register and KRTK firm panel.</span></p>
+<p><span class="source">Note: preferred model. Size: largest employment over the three years before the award. 1–9 employees: also HUF 1 million of sales at <em>g</em>−1. Source: award register and KRTK firm panel.</span></p>
 </div>
-<p><span class="more"><a href="#/x-samples">Cohorts 2012–2016, domestic firms, manufacturing of any size</a> · Back to <a href="#/larger">Recipients get larger</a></span></p>
+<p><span class="more"><a href="#/x-samples">Wider samples, cohorts 2012–2016, domestic firms</a> · Back to <a href="#/larger">Recipients get larger</a></span></p>
 </section>
 <section id="checks-and-robustness" class="slide level2 divider center">
 <h2>3 · Checks and robustness</h2>
@@ -1621,6 +1674,40 @@ Balázs Muraközy
 <div class="stage" data-chart="design"></div>
 </div>
 <p><span class="source">Note: two-digit industry; size group 10–49 or 50–249; award number 1, 2, 3+; Central Hungary or not. Schematic. Back to <a href="#/treatment">The estimand</a></span></p>
+</section>
+<section id="x-model" class="slide level2 center" data-visibility="uncounted">
+<h2>Stacked difference-in-differences: the two steps</h2>
+<div class="eq">Δ<i>Y</i><sub><i>jgh</i></sub> = <span class="sum">Σ</span><sub><i>k</i></sub> <i>β</i><sub><i>k</i></sub> <i>D</i><sub><i>jg</i></sub> 1[<i>h</i> = <i>k</i>] + <span class="sum">Σ</span><sub><i>k</i></sub> <i>X′</i><sub><i>j</i>, <i>g</i>−1</sub> <i>γ</i><sub><i>k</i></sub> 1[<i>h</i> = <i>k</i>] + <i>α</i><sub><i>c</i>(<i>j</i>,<i>g</i>), <i>h</i></sub> + <i>ε</i><sub><i>jgh</i></sub></div>
+<div class="split left520">
+<div>
+<div class="pts sm">
+<ul>
+<li><strong>Unit</strong>: firm <em>j</em> in award year <em>g</em>.</li>
+<li><strong>Cell</strong> <em>c</em>: award year, industry, size group, award number, region.</li>
+</ul>
+</div>
+<div class="pts sm fragment ts-step">
+<ul>
+<li>Δ<em>Y</em>: change in logs, <em>g</em>−1 to <em>g</em>+<em>h</em>.</li>
+<li><strong>Cell DiD</strong>: recipients minus comparison firms.</li>
+<li>Comparison firms weigh as much as recipients.</li>
+</ul>
+</div>
+<div class="pts sm fragment ts-step">
+<ul>
+<li><strong>β</strong>: average of the cell DiDs, weighted by recipients.</li>
+</ul>
+</div>
+<div class="pts sm fragment ts-step">
+<ul>
+<li><strong>Covariates</strong> <em>X</em> at <em>g</em>−1 adjust β.</li>
+</ul>
+</div>
+</div>
+<div class="stage short" data-chart="twostep"></div>
+</div>
+<p><span class="source">Note: covariates <em>X</em> at <em>g</em>−1, 17 in all: size, TFP index, sales growth <em>g</em>−3 to <em>g</em>−1, exporter, foreign, award clock, age, region. Weighted least squares, standard errors clustered by firm. Stacked DiD: Cengiz et al. (2019), Wing et al. (2024); treatment history: Imai et al. (2023); staggered timing: Callaway and Sant’Anna (2021), Goodman-Bacon (2021).</span></p>
+<p><span class="more"><a href="#/checks">Checks</a> · <a href="#/x-threats">Identifying assumptions and threats</a> · Back to <a href="#/model">the model</a></span></p>
 </section>
 <section id="placebo" class="slide level2 center" data-visibility="uncounted">
 <h2>A placebo on non-recipients</h2>
@@ -2579,7 +2666,7 @@ Balázs Muraközy
 <li>Cohorts 2012–2016 only, so that every window ends by 2019: sales 0.26, TFP index −0.06. Domestic firms only: within 0.01 of the main sample.</li>
 </ul>
 </div>
-<p><span class="more">Back to <a href="#/segment">Today: where the subsidies should work best</a> · <a href="#/samples3">The main estimates in three samples</a></span></p>
+<p><span class="more">Back to <a href="#/segment">Today: the programmes where most of the money went</a> · <a href="#/samples3">The main estimates in three separate samples</a></span></p>
 
 </section>
     </div>
@@ -7154,15 +7241,33 @@ window.LIB.DATA = {
     "label": "Manufacturing, 10–249 employees",
     "sub": "the main sample",
     "h": [
+     -4,
+     -3,
+     -2,
      -1,
+     0,
+     1,
+     2,
      3
     ],
     "rec": [
+     -0.412,
+     -0.272,
+     -0.128,
      0.0,
+     0.191,
+     0.286,
+     0.23,
      0.154
     ],
     "comp": [
+     -0.363,
+     -0.244,
+     -0.11,
      0.0,
+     -0.02,
+     -0.09,
+     -0.176,
      -0.243
     ],
     "est": 0.398,
@@ -7174,52 +7279,88 @@ window.LIB.DATA = {
     "controls": 28199
    },
    {
-    "key": "econ",
-    "label": "All industries, 10–249 employees",
+    "key": "nonman",
+    "label": "Outside manufacturing, 10–249 employees",
     "sub": "the same size rule",
     "h": [
+     -4,
+     -3,
+     -2,
      -1,
+     0,
+     1,
+     2,
      3
     ],
     "rec": [
+     -0.508,
+     -0.333,
+     -0.151,
      0.0,
-     0.211
+     0.207,
+     0.309,
+     0.266,
+     0.237
     ],
     "comp": [
+     -0.447,
+     -0.291,
+     -0.125,
      0.0,
-     -0.193
+     -0.027,
+     -0.089,
+     -0.149,
+     -0.17
     ],
-    "est": 0.404,
-    "se": 0.011,
-    "rec3": 0.211,
-    "comp3": -0.193,
-    "comp3_matched": -0.159,
-    "events": 8697,
-    "controls": 159948
+    "est": 0.408,
+    "se": 0.014,
+    "rec3": 0.237,
+    "comp3": -0.17,
+    "comp3_matched": -0.131,
+    "events": 5968,
+    "controls": 131749
    },
    {
-    "key": "all",
-    "label": "All industries, all firms",
-    "sub": "1+ employees, HUF 1m+ sales",
+    "key": "micro",
+    "label": "Manufacturing, 1–9 employees",
+    "sub": "smaller firms",
     "h": [
+     -4,
+     -3,
+     -2,
      -1,
+     0,
+     1,
+     2,
      3
     ],
     "rec": [
+     -0.587,
+     -0.424,
+     -0.199,
      0.0,
-     0.516
+     0.47,
+     0.629,
+     0.641,
+     0.676
     ],
     "comp": [
+     -0.523,
+     -0.358,
+     -0.181,
      0.0,
-     -0.191
+     -0.11,
+     -0.221,
+     -0.265,
+     -0.275
     ],
-    "est": 0.707,
-    "se": 0.009,
-    "rec3": 0.516,
-    "comp3": -0.191,
-    "comp3_matched": -0.111,
-    "events": 16951,
-    "controls": 952690
+    "est": 0.951,
+    "se": 0.032,
+    "rec3": 0.676,
+    "comp3": -0.275,
+    "comp3_matched": -0.195,
+    "events": 1164,
+    "controls": 64401
    }
   ],
   "lemp": [
@@ -7228,15 +7369,33 @@ window.LIB.DATA = {
     "label": "Manufacturing, 10–249 employees",
     "sub": "the main sample",
     "h": [
+     -4,
+     -3,
+     -2,
      -1,
+     0,
+     1,
+     2,
      3
     ],
     "rec": [
+     -0.186,
+     -0.122,
+     -0.056,
      0.0,
+     0.04,
+     0.062,
+     0.048,
      0.017
     ],
     "comp": [
+     -0.159,
+     -0.106,
+     -0.042,
      0.0,
+     -0.023,
+     -0.061,
+     -0.119,
      -0.186
     ],
     "est": 0.203,
@@ -7248,52 +7407,88 @@ window.LIB.DATA = {
     "controls": 28009
    },
    {
-    "key": "econ",
-    "label": "All industries, 10–249 employees",
+    "key": "nonman",
+    "label": "Outside manufacturing, 10–249 employees",
     "sub": "the same size rule",
     "h": [
+     -4,
+     -3,
+     -2,
      -1,
+     0,
+     1,
+     2,
      3
     ],
     "rec": [
+     -0.249,
+     -0.141,
+     -0.051,
      0.0,
-     0.019
+     0.036,
+     0.062,
+     0.052,
+     0.02
     ],
     "comp": [
+     -0.214,
+     -0.122,
+     -0.038,
      0.0,
-     -0.194
+     -0.044,
+     -0.088,
+     -0.137,
+     -0.197
     ],
-    "est": 0.213,
-    "se": 0.006,
-    "rec3": 0.019,
-    "comp3": -0.194,
-    "comp3_matched": -0.213,
-    "events": 8684,
-    "controls": 159890
+    "est": 0.217,
+    "se": 0.008,
+    "rec3": 0.02,
+    "comp3": -0.197,
+    "comp3_matched": -0.219,
+    "events": 5964,
+    "controls": 131881
    },
    {
-    "key": "all",
-    "label": "All industries, all firms",
-    "sub": "1+ employees, HUF 1m+ sales",
+    "key": "micro",
+    "label": "Manufacturing, 1–9 employees",
+    "sub": "smaller firms",
     "h": [
+     -4,
+     -3,
+     -2,
      -1,
+     0,
+     1,
+     2,
      3
     ],
     "rec": [
+     -0.155,
+     -0.129,
+     -0.065,
      0.0,
-     0.109
+     0.111,
+     0.159,
+     0.192,
+     0.198
     ],
     "comp": [
+     -0.141,
+     -0.122,
+     -0.057,
      0.0,
-     -0.111
+     0.004,
+     -0.012,
+     -0.042,
+     -0.047
     ],
-    "est": 0.22,
-    "se": 0.005,
-    "rec3": 0.109,
-    "comp3": -0.111,
-    "comp3_matched": -0.118,
-    "events": 16832,
-    "controls": 947645
+    "est": 0.245,
+    "se": 0.017,
+    "rec3": 0.198,
+    "comp3": -0.047,
+    "comp3_matched": -0.055,
+    "events": 1157,
+    "controls": 63158
    }
   ],
   "lsales": [
@@ -7302,15 +7497,33 @@ window.LIB.DATA = {
     "label": "Manufacturing, 10–249 employees",
     "sub": "the main sample",
     "h": [
+     -4,
+     -3,
+     -2,
      -1,
+     0,
+     1,
+     2,
      3
     ],
     "rec": [
+     -0.274,
+     -0.178,
+     -0.073,
      0.0,
+     0.044,
+     0.066,
+     0.047,
      -0.0
     ],
     "comp": [
+     -0.233,
+     -0.178,
+     -0.067,
      0.0,
+     -0.029,
+     -0.07,
+     -0.143,
      -0.231
     ],
     "est": 0.23,
@@ -7322,52 +7535,88 @@ window.LIB.DATA = {
     "controls": 28177
    },
    {
-    "key": "econ",
-    "label": "All industries, 10–249 employees",
+    "key": "nonman",
+    "label": "Outside manufacturing, 10–249 employees",
     "sub": "the same size rule",
     "h": [
+     -4,
+     -3,
+     -2,
      -1,
+     0,
+     1,
+     2,
      3
     ],
     "rec": [
+     -0.327,
+     -0.172,
+     -0.034,
      0.0,
-     0.006
+     0.056,
+     0.102,
+     0.092,
+     0.008
     ],
     "comp": [
+     -0.284,
+     -0.172,
+     -0.044,
      0.0,
-     -0.232
+     -0.04,
+     -0.065,
+     -0.124,
+     -0.233
     ],
-    "est": 0.238,
-    "se": 0.009,
-    "rec3": 0.006,
-    "comp3": -0.232,
-    "comp3_matched": -0.234,
-    "events": 8704,
-    "controls": 160863
+    "est": 0.241,
+    "se": 0.011,
+    "rec3": 0.008,
+    "comp3": -0.233,
+    "comp3_matched": -0.233,
+    "events": 5974,
+    "controls": 132686
    },
    {
-    "key": "all",
-    "label": "All industries, all firms",
-    "sub": "1+ employees, HUF 1m+ sales",
+    "key": "micro",
+    "label": "Manufacturing, 1–9 employees",
+    "sub": "smaller firms",
     "h": [
+     -4,
+     -3,
+     -2,
      -1,
+     0,
+     1,
+     2,
      3
     ],
     "rec": [
+     -0.402,
+     -0.287,
+     -0.095,
      0.0,
-     0.06
+     0.087,
+     0.091,
+     0.124,
+     0.104
     ],
     "comp": [
+     -0.345,
+     -0.287,
+     -0.118,
      0.0,
-     -0.202
+     -0.061,
+     -0.129,
+     -0.156,
+     -0.188
     ],
-    "est": 0.262,
-    "se": 0.007,
-    "rec3": 0.06,
-    "comp3": -0.202,
-    "comp3_matched": -0.178,
-    "events": 16929,
-    "controls": 1000415
+    "est": 0.292,
+    "se": 0.024,
+    "rec3": 0.104,
+    "comp3": -0.188,
+    "comp3_matched": -0.156,
+    "events": 1158,
+    "controls": 66400
    }
   ],
   "tfp": [
@@ -7376,15 +7625,33 @@ window.LIB.DATA = {
     "label": "Manufacturing, 10–249 employees",
     "sub": "the main sample",
     "h": [
+     -4,
+     -3,
+     -2,
      -1,
+     0,
+     1,
+     2,
      3
     ],
     "rec": [
+     0.003,
      0.0,
+     0.007,
+     0.0,
+     -0.041,
+     -0.063,
+     -0.049,
      -0.047
     ],
     "comp": [
+     0.003,
+     -0.019,
+     -0.003,
      0.0,
+     -0.001,
+     0.014,
+     0.018,
      0.002
     ],
     "est": -0.049,
@@ -7396,52 +7663,88 @@ window.LIB.DATA = {
     "controls": 27169
    },
    {
-    "key": "econ",
-    "label": "All industries, 10–249 employees",
+    "key": "nonman",
+    "label": "Outside manufacturing, 10–249 employees",
     "sub": "the same size rule",
     "h": [
+     -4,
+     -3,
+     -2,
      -1,
+     0,
+     1,
+     2,
      3
     ],
     "rec": [
+     0.032,
+     0.047,
+     0.05,
      0.0,
-     -0.062
+     -0.03,
+     -0.031,
+     -0.019,
+     -0.068
     ],
     "comp": [
+     0.029,
+     0.023,
+     0.024,
      0.0,
-     -0.013
+     0.007,
+     0.038,
+     0.039,
+     -0.019
     ],
     "est": -0.049,
-    "se": 0.006,
-    "rec3": -0.062,
-    "comp3": -0.013,
-    "comp3_matched": -0.007,
-    "events": 8625,
-    "controls": 154621
+    "se": 0.008,
+    "rec3": -0.068,
+    "comp3": -0.019,
+    "comp3_matched": -0.013,
+    "events": 5919,
+    "controls": 127452
    },
    {
-    "key": "all",
-    "label": "All industries, all firms",
-    "sub": "1+ employees, HUF 1m+ sales",
+    "key": "micro",
+    "label": "Manufacturing, 1–9 employees",
+    "sub": "smaller firms",
     "h": [
+     -4,
+     -3,
+     -2,
      -1,
+     0,
+     1,
+     2,
      3
     ],
     "rec": [
+     -0.036,
+     -0.008,
+     0.025,
      0.0,
-     -0.156
+     -0.13,
+     -0.207,
+     -0.195,
+     -0.221
     ],
     "comp": [
+     -0.018,
+     -0.031,
+     -0.011,
      0.0,
-     -0.021
+     -0.017,
+     -0.027,
+     -0.011,
+     -0.028
     ],
-    "est": -0.135,
-    "se": 0.006,
-    "rec3": -0.156,
-    "comp3": -0.021,
-    "comp3_matched": -0.01,
-    "events": 16675,
-    "controls": 859822
+    "est": -0.193,
+    "se": 0.02,
+    "rec3": -0.221,
+    "comp3": -0.028,
+    "comp3_matched": 0.002,
+    "events": 1145,
+    "controls": 57807
    }
   ]
  }
@@ -7475,7 +7778,7 @@ window.LIB.DATA = {
  *   nofuture   check 1: the range of five estimates and the preferred one, by outcome (v0.11)
  *   groups     means of recipients and comparison firms, and the gap, by technology intensity and award cohort
  *   losdist    recipients, firms that applied and lost, firms that did not apply
- *   samples3   recipients, comparison firms and the gap at +3 in three samples
+ *   samples3   recipients, comparison firms and the gap at +3 in three separate samples
  */
 (function () {
   'use strict';
@@ -8062,7 +8365,7 @@ window.LIB.DATA = {
     };
 
     // ---------------------------------------------------------------------
-    // samples3: recipients, comparison firms and the gap at +3 in three samples
+    // samples3: recipients, comparison firms and the gap at +3 in three separate samples
     // (samples3.py). Faint paths lead to the two means at +3; one scale per outcome.
     // ---------------------------------------------------------------------
     CH.samples3 = (el) => {
@@ -8451,6 +8754,7 @@ window.LIB.DATA = {
     'Linear pre-award trend continued (M = {0})': 'Folytatódó előtrend (M = {0})',
     'Low technology': 'Alacsony technológia',
     'Manufacturing, {0}–{1} employees': 'Feldolgozóipar, {0}–{1} fő',
+    'Outside manufacturing, {0}–{1} employees': 'Feldolgozóiparon kívül, {0}–{1} fő',
     'Mean levels, exit as zero (Poisson)': 'Átlagos szintek, kilépés nullaként (Poisson)',
     'Medium-high, high technology': 'Közepesen magas és magas technológia',
     'Medium-low technology': 'Közepesen alacsony technológia',
@@ -8480,13 +8784,13 @@ window.LIB.DATA = {
     'cell {0} · {1} · food · {2}–{3} · first award': '{0}. cella · {1} · élelmiszer · {2}–{3} fő · első támogatás',
     'cell {0} · {1} · machinery · {2}–{3} · second award': '{0}. cella · {1} · gépgyártás · {2}–{3} fő · második támogatás',
     'cell {0} · {1} · metals · {2}–{3} · first award': '{0}. cella · {1} · fémipar · {2}–{3} fő · első támogatás',
-    'change in logs, year {0} to {1}': 'log változás, {0}. évtől {1}. évig',
+    'change in logs, year {0} to {1}': 'a log változása, {0}. évtől {1}. évig',
     'cohort': 'kohorsz',
     'comparison': 'kontroll',
     'comparison firms': 'kontrollcégek',
     'covariates X at g{0}: size, TFP, growth, …': 'X kovariánsok g{0}-ben: méret, TFP, növekedés, …',
     'did not apply': 'nem pályázott',
-    'dot height: change in logs,': 'pont magassága: log változás,',
+    'dot height: change in logs,': 'pont magassága: a log változása,',
     'dotted: DiD': 'pontozott: DiD',
     'dotted: gap (DiD)': 'pontozott: különbség (DiD)',
     'each dot: one firm in award year g': 'minden pont egy cég a g támogatási évben',
@@ -8508,17 +8812,17 @@ window.LIB.DATA = {
     'gap₃': 'különbség₃',
     'gap₃ · {0} recipients': 'különbség₃ · {0} nyertes',
     'g{0} to g+h': 'g{0}-től g+h-ig',
-    'illustration · change in logs from year {0}': 'illusztráció · log változás a {0}. évhez képest',
+    'illustration · change in logs from year {0}': 'illusztráció · a log változása a {0}. évhez képest',
     'illustration · height of a factory: sales': 'illusztráció · a gyár magassága: árbevétel',
     'intensity': 'intenzitás',
     'log points, three years after the award': 'log pont, három évvel a támogatás után',
     'mean': 'átlag',
     'mean DiD {0} ({1})': 'átlagos DiD: {0} ({1})',
-    'mean change in logs from year {0}': 'átlagos log változás a {0}. évhez képest',
+    'mean change in logs from year {0}': 'a log átlagos változása a {0}. évhez képest',
     'median': 'medián',
     'no award': 'nincs támogatás',
     'not used': 'nem használjuk',
-    'percentile of the change in logs, year {0} to {1}': 'a log változás percentilise, {0}. évtől {1}. évig',
+    'percentile of the change in logs, year {0} to {1}': 'a log változásának percentilise, {0}. évtől {1}. évig',
     'percentile of the change, year {0} to {1}': 'a változás percentilise, {0}. évtől {1}. évig',
     'preferred': 'fő becslés',
     'preferred {0}': 'fő becslés: {0}',
@@ -8531,13 +8835,14 @@ window.LIB.DATA = {
     'second': 'második',
     'the lower tail': 'az alsó szél',
     'the main sample · {0} events at {1}': 'fő minta · {0} esemény, {1}. év',
+    'smaller firms · {0} events at {1}': 'kisebb cégek · {0} esemény, {1}. év',
     'the mean DiD split by rank in the distribution': 'az átlagos DiD felbontása az eloszlás szerint',
     'the same size rule · {0} events at {1}': 'ugyanaz a méretszabály · {0} esemény, {1}. év',
     'third or later': 'harmadik vagy későbbi',
     'three years after': 'három évvel később',
     'top {0}%': 'felső {0}%',
     'trend may bend by {0} a year': 'a trend évente {0}-et hajolhat',
-    'vertical axis: mean change in logs from the year before the award': 'függőleges tengely: átlagos log változás a támogatás előtti évhez képest',
+    'vertical axis: mean change in logs from the year before the award': 'függőleges tengely: a log átlagos változása a támogatás előtti évhez képest',
     'year': 'év',
     'year before': 'előző év',
     'year g': 'g év',
@@ -8606,47 +8911,26 @@ window.LIB.DATA = {
 </script>
 
     <!-- Ministry of Finance support statement, PM-KRTK contract point 6.5 (Hungarian or English text by page language, subsidies/pm-input/pm-disclaimer.txt). Added to the title slide, with a link to the other language. -->
-
     <script>
-
     document.addEventListener('DOMContentLoaded', () => {
-
       const t = document.getElementById('title-slide');
-
       if (!t) return;
-
       const p = document.createElement('p');
-
       p.className = 'statement';
-
       const hu = /^hu/.test(document.documentElement.lang || '');
-
       p.textContent = hu
-
-        ? 'Ez a tanulmány a Pénzügyminisztérium támogatásával készült. A tanulmányban kifejtett nézetek kizárólag a szerzők nézetei, és nem feltétlenül tükrözik a Pénzügyminisztérium álláspontját. Diák v0.15.'
-
-        : 'This study was supported by the Hungarian Ministry of Finance. The views expressed in this paper are solely those of the authors and do not necessarily reflect the views of the Hungarian Ministry of Finance. Slides v0.15.';
-
+        ? 'Ez a tanulmány a Pénzügyminisztérium támogatásával készült. A tanulmányban kifejtett nézetek kizárólag a szerzők nézetei, és nem feltétlenül tükrözik a Pénzügyminisztérium álláspontját. Diák v0.16.'
+        : 'This study was supported by the Hungarian Ministry of Finance. The views expressed in this paper are solely those of the authors and do not necessarily reflect the views of the Hungarian Ministry of Finance. Slides v0.16.';
       t.appendChild(p);
-
       // link to the other language: public site has en/ and hu/ folders, the repo has index.html and index-hu.html
-
       const a = document.createElement('a');
-
       a.className = 'langswitch';
-
       const site = /\/(en|hu)\/(index\.html)?$/.test(location.pathname);
-
       a.href = site ? (hu ? '../en/' : '../hu/') : (hu ? 'index.html' : 'index-hu.html');
-
       a.textContent = hu ? 'English version' : 'Magyar változat';
-
       t.appendChild(a);
-
     });
-
     </script>
-
     <script id="quarto-html-after-body" type="application/javascript">
       window.document.addEventListener("DOMContentLoaded", function (event) {
         const tabsets =  window.document.querySelectorAll(".panel-tabset-tabby")
