@@ -1219,72 +1219,60 @@ Balázs Muraközy
 </div>
 <p><span class="more"><a href="#/x-data">Data details</a> · <a href="#/x-tfp">Three measures of TFP</a></span></p>
 </section>
-<section id="design" class="slide level2 center">
-<h2>How the comparison works</h2>
-<div class="split left460">
-<div>
-<div class="pts sm">
-<ul>
-<li>Estimate within cells, then aggregate.</li>
-<li><strong>Cell</strong>: award year, industry, size group, award number, region.</li>
-<li><strong>Recipients</strong>: the <em>n</em>-th award in <em>g</em>.</li>
-<li><strong>Comparison</strong>: same cell, no award in <em>g</em>, <em>n</em>−1 awards before.</li>
-<li><strong>Outcome</strong>: the change from <em>g</em>−1 to <em>g</em>+<em>h</em>.</li>
-<li><strong>Gap (DiD)</strong>: recipients’ mean change minus comparison firms’.</li>
-</ul>
-</div>
-<div class="pts sm fragment design-step">
-<ul>
-<li>A next award ends the window.
-<ul>
-<li>recipients: followed until their next award</li>
-<li>comparison firms: no award from <em>g</em> to <em>g</em>+<em>h</em></li>
-<li>another award within three years of a first: 41% of recipients, 13% of comparison firms</li>
-</ul></li>
-<li>Stack the award years 2012–2022.</li>
-</ul>
-</div>
-</div>
-<div class="stage" data-chart="design"></div>
-</div>
-<p><span class="source">Note: two-digit industry; size group 10–49 or 50–249; award number 1, 2, 3+; Central Hungary or not. Schematic. <a href="#/repeat">Further awards</a></span></p>
-</section>
 <section id="treatment" class="slide level2 center">
-<h2>Estimand and design: the firm’s next award</h2>
+<h2>The estimand: the effect of a firm’s next award</h2>
 <div class="eq"><i>ATT</i>(<i>h</i>) = <i>E</i> [ <i>Y</i><sub><i>i</i>, <i>g</i>+<i>h</i></sub>(1) − <i>Y</i><sub><i>i</i>, <i>g</i>+<i>h</i></sub>(0)  |  <i>D</i><sub><i>ig</i></sub> = 1,  <i>g′</i>(<i>i</i>) &gt; <i>g</i>+<i>h</i>,  alive at <i>g</i>+<i>h</i> ],    <i>h</i> = 0, …, 3</div>
-<div class="split even">
-<div class="pts sm">
-<ul>
-<li><strong>Treatment</strong> <em>D</em> = 1: firm <em>i</em> receives its <em>n</em>-th award in year <em>g</em>.</li>
-<li><strong>Counterfactual</strong> <em>Y</em>(0): no award from <em>g</em> to <em>g</em>+<em>h</em>, given the <em>n</em>−1 earlier awards.</li>
-<li><strong>Estimand</strong>: the average effect of one award, over award events.</li>
-</ul>
-</div>
+<p><span class="source"><em>D</em> = 1: firm <em>i</em> receives its <em>n</em>-th award in year <em>g</em>. <em>Y</em>(0): no award from <em>g</em> to <em>g</em>+<em>h</em>, given its <em>n</em>−1 earlier awards. <em>g′</em>(<em>i</em>): the year of its next award.</span></p>
 <div class="claims">
 <ul>
-<li><strong>Exact matching on cells</strong>
+<li><strong>The treatment is the next award, not the first</strong>
 <ul>
-<li>industry, size group, region, award history</li>
+<li>a firm with three awards gives three events</li>
+<li>comparison firms of an <em>n</em>-th award have <em>n</em>−1 earlier awards</li>
 </ul></li>
-<li><strong>Stacked by award year</strong>
+<li><strong>One award on its own</strong>
 <ul>
-<li>change from <em>g</em>−1 to <em>g</em>+<em>h</em></li>
+<li>recipients are followed until their next award</li>
+<li>another award within three years of a first: 41% of recipients, 13% of comparison firms</li>
 </ul></li>
-<li><strong>Covariate adjustment</strong>
+<li><strong>Surviving firms</strong>
 <ul>
-<li>17 covariates at <em>g</em>−1</li>
+<li>firms in the data at <em>g</em>+<em>h</em>; exit is a separate outcome</li>
 </ul></li>
 </ul>
 </div>
-</div>
-<div class="minor">
+<p><span class="more"><a href="#/design">Schematic of the comparison</a> · <a href="#/repeat">Further awards</a> · <a href="#/x-counts">Events and comparison firms by event time</a></span></p>
+</section>
+<section id="challenges" class="slide level2 center">
+<h2>The model has to do five things</h2>
+<div class="claims">
 <ul>
-<li>A firm with three awards contributes three events; each event counts once.</li>
-<li>Recipients are followed until their next award, <em>g′</em>(<em>i</em>).</li>
-<li>Firms alive at <em>g</em>+<em>h</em>.</li>
+<li><strong>Compare within the calendar year</strong>
+<ul>
+<li>macro shocks: comparison firms’ sales +0.02 in 2021, −0.18 in 2020</li>
+</ul></li>
+<li><strong>Condition on award history</strong>
+<ul>
+<li>repeated wins: 71% of events are a firm’s second or later award</li>
+</ul></li>
+<li><strong>Condition on the traits that predict an award</strong>
+<ul>
+<li>cells: industry, size group, region; 17 covariates at <em>g</em>−1</li>
+</ul></li>
+<li><strong>Deal with selection on a growth phase</strong>
+<ul>
+<li>pre-award sales growth is a covariate; pre-trends are a check</li>
+</ul></li>
+<li><strong>Define the comparison group consistently</strong>
+<ul>
+<li>recipients until their next award; comparison firms with no award to <em>g</em>+<em>h</em></li>
+</ul></li>
 </ul>
 </div>
-<p><span class="more"><a href="#/x-counts">Events and comparison firms by event time</a></span></p>
+<div class="prose">
+<p><span class="q">Many small DiDs, one in each cell, then their average. Subgroup effects are averages over the same cells.</span></p>
+</div>
+<p><span class="more"><a href="#/checks">Alternative modelling choices and robustness checks</a> · <a href="#/pretrend">Pre-award trends</a> · <a href="#/x-threats">Identifying assumptions and threats</a></span></p>
 </section>
 <section id="model" class="slide level2 center">
 <h2>Stacked difference-in-differences within cells</h2>
@@ -1300,13 +1288,13 @@ Balázs Muraközy
 <div class="pts sm fragment ts-step">
 <ul>
 <li>Δ<em>Y</em>: change in logs, <em>g</em>−1 to <em>g</em>+<em>h</em>.</li>
-<li><strong>Gap</strong>: recipients minus comparison firms, by cell.</li>
+<li><strong>Cell DiD</strong>: recipients minus comparison firms.</li>
 <li>Comparison firms weigh as much as recipients.</li>
 </ul>
 </div>
 <div class="pts sm fragment ts-step">
 <ul>
-<li><strong>β</strong>: cell gaps weighted by recipient events.</li>
+<li><strong>β</strong>: average of the cell DiDs, weighted by recipients.</li>
 </ul>
 </div>
 <div class="pts sm fragment ts-step">
@@ -1318,7 +1306,7 @@ Balázs Muraközy
 <div class="stage short" data-chart="twostep"></div>
 </div>
 <p><span class="source">Note: covariates <em>X</em> at <em>g</em>−1, 17 in all: size, TFP index, sales growth <em>g</em>−3 to <em>g</em>−1, exporter, foreign, award clock, age, region. Weighted least squares, standard errors clustered by firm. Stacked DiD: Cengiz et al. (2019), Wing et al. (2024); treatment history: Imai et al. (2023); staggered timing: Callaway and Sant’Anna (2021), Goodman-Bacon (2021).</span></p>
-<p><span class="more"><a href="#/x-threats">Identifying assumptions and threats</a> · <a href="#/x-counts">Events and comparison firms by event time</a> · <a href="#/x-refs">References</a></span></p>
+<p><span class="more"><a href="#/checks">Checks</a> · <a href="#/x-threats">Identifying assumptions and threats</a> · <a href="#/x-refs">References</a></span></p>
 </section>
 <section id="main-estimates" class="slide level2 divider center">
 <h2>2 · Main estimates</h2>
@@ -1496,16 +1484,16 @@ Balázs Muraközy
 <li>2,246 firm-years; 151 to 520 per year from 2016.</li>
 <li>No conditioning on later awards on either side.</li>
 <li>Three years on: 3,943 recipient events and 1,086 loser firm-years.</li>
-<li>Losers grow like all non-recipients in employment, but add some capital.
+<li>Losers against non-applicants, mean change:
 <ul>
-<li>employment: +0.17 against losers and against all</li>
-<li>assets: +0.22 against losers, +0.39 against all</li>
+<li>employment: +0.06 (0.03)</li>
+<li>tangible assets: +0.26 (0.04)</li>
 </ul></li>
 </ul>
 </div>
 <div class="stage" data-chart="losers-es"></div>
 </div>
-<p><span class="source">Note: preferred cells and covariates; 95% intervals; at +3 standard errors in parentheses. Losers: Treasury register of state support. Recipients: public list of supported projects, award year by contract. <a href="#/x-losers">Both rules, whole economy</a></span></p>
+<p><span class="source">Note: preferred cells and covariates; 95% intervals; at +3 standard errors in parentheses. Losers: Treasury register of state support. Recipients: public list of supported projects, award year by contract. Losers against non-applicants: mean change to <em>g</em>+3, no covariates. <a href="#/x-losers">Both rules, whole economy</a></span></p>
 </section>
 <section id="losdist" class="slide level2 center">
 <h2>Check 1: losers do slightly better than non-applicants</h2>
@@ -1528,15 +1516,19 @@ Balázs Muraközy
 <p><span class="source">Note: 3,943 recipient events, later awards included, no conditioning on later awards on either side. No covariates. Did not apply: no application in <em>g</em>−1 or <em>g</em>.</span></p>
 </section>
 <section id="nofuture" class="slide level2 center">
-<h2>Check 2: removing the conditioning on later awards</h2>
+<h2>Check 2: the impact of modelling choices on later awards</h2>
 <div class="split">
 <div class="pts sm">
 <ul>
+<li>Two choices: how long recipients are followed, and which firms are comparison firms.</li>
 <li><strong>Preferred</strong>: recipients until their next award; comparison firms with no award to <em>g</em>+<em>h</em>.</li>
-<li>Recipients through later awards.</li>
-<li>All non-recipients of <em>g</em> as comparison firms.</li>
-<li>Both: no conditioning on the future.</li>
-<li>Both, scaled to one award.</li>
+<li>Alternatives change one choice or both:
+<ul>
+<li>recipients through later awards</li>
+<li>all non-recipients of <em>g</em> as comparison firms</li>
+<li>both: no conditioning on the future</li>
+<li>both, scaled to one award</li>
+</ul></li>
 </ul>
 </div>
 <div class="stage" data-chart="nofuture"></div>
@@ -1581,7 +1573,7 @@ Balázs Muraközy
 </ul>
 </div>
 </div>
-<p><span class="more"><a href="#/losers">Losers</a> · <a href="#/nofuture">Later awards</a> · <a href="#/x-rule">Comparison rule</a> · <a href="#/pretrend">Pre-trends</a> · <a href="#/bounds">Bounds</a> · <a href="#/placebo">Placebo</a> · <a href="#/x-tfp">TFP</a> · <a href="#/x-exit">Exit</a> · <a href="#/x-samples">Samples</a></span></p>
+<p><span class="more"><a href="#/losers">Losers</a> · <a href="#/nofuture">Later awards</a> · <a href="#/x-rule">Comparison rule</a> · <a href="#/pretrend">Pre-trends</a> · <a href="#/bounds">Bounds</a> · <a href="#/placebo">Placebo</a> · <a href="#/x-tfp">TFP</a> · <a href="#/x-exit">Exit</a> · <a href="#/x-samples">Samples</a> · Back to <a href="#/model">the model</a></span></p>
 </section>
 <section id="reading" class="slide level2 center">
 <h2>Alternative modelling choices and robustness checks: results</h2>
@@ -1669,6 +1661,36 @@ Balázs Muraközy
 </section>
 <section id="extensions" class="slide level2 divider center" data-visibility="uncounted">
 <h2>Extensions</h2>
+</section>
+<section id="design" class="slide level2 center" data-visibility="uncounted">
+<h2>How the comparison works</h2>
+<div class="split left460">
+<div>
+<div class="pts sm">
+<ul>
+<li>Estimate within cells, then aggregate.</li>
+<li><strong>Cell</strong>: award year, industry, size group, award number, region.</li>
+<li><strong>Recipients</strong>: the <em>n</em>-th award in <em>g</em>.</li>
+<li><strong>Comparison</strong>: same cell, no award in <em>g</em>, <em>n</em>−1 awards before.</li>
+<li><strong>Outcome</strong>: the change from <em>g</em>−1 to <em>g</em>+<em>h</em>.</li>
+<li><strong>Gap (DiD)</strong>: recipients’ mean change minus comparison firms’.</li>
+</ul>
+</div>
+<div class="pts sm fragment design-step">
+<ul>
+<li>A next award ends the window.
+<ul>
+<li>recipients: followed until their next award</li>
+<li>comparison firms: no award from <em>g</em> to <em>g</em>+<em>h</em></li>
+<li>another award within three years of a first: 41% of recipients, 13% of comparison firms</li>
+</ul></li>
+<li>Stack the award years 2012–2022.</li>
+</ul>
+</div>
+</div>
+<div class="stage" data-chart="design"></div>
+</div>
+<p><span class="source">Note: two-digit industry; size group 10–49 or 50–249; award number 1, 2, 3+; Central Hungary or not. Schematic. Back to <a href="#/treatment">The estimand</a></span></p>
 </section>
 <section id="placebo" class="slide level2 center" data-visibility="uncounted">
 <h2>A placebo on non-recipients</h2>
@@ -1915,7 +1937,7 @@ Balázs Muraközy
 </div>
 </div>
 <p><span class="source">Note: recipient events of award years 2012–2020 in the estimation sample. Further award: GINOP/GOP+, at least HUF 1 million, in <em>g</em>+1 to <em>g</em>+3.</span></p>
-<p><span class="more">Back to <a href="#/design">How the comparison works</a> · <a href="#/het">Effects by award number and award size</a></span></p>
+<p><span class="more">Back to <a href="#/treatment">The estimand</a> · <a href="#/het">Effects by award number and award size</a></span></p>
 </section>
 <section id="byn" class="slide level2 center" data-visibility="uncounted">
 <h2>Effects by award number</h2>
@@ -8118,8 +8140,8 @@ window.LIB.DATA = {
           coins.push({ g, f, x: 34 + f.i * 58 + (c - 1) * 13, t0: 250 + j * 380 + c * 170 });
         }
       });
-      const marks = S('g'), q = S('text', { x: 34, y: 0, class: 'lbl-sm', style: 'fill:var(--ink-2);font-style:italic', text: 'productivity?' });
-      svg.append(marks, q);
+      const marks = S('g');
+      svg.append(marks);
       svg.appendChild(S('text', { x: 6, y: ground + 24, class: 'tick', text: 'illustration · height of a factory: sales' }));
       const meanEnd = (aw) => { const v = F.filter((f) => f.award === aw).map(end); return v.reduce((a, b) => a + b, 0) / v.length; };
       const frame = (t) => {
@@ -8148,8 +8170,6 @@ window.LIB.DATA = {
             S('text', { x: xm + 24, y: yb + 5, class: 'lbl-sm', style: 'fill:var(--recip)', text: 'recipients' }),
             S('text', { x: xm + 24, y: ya + 5, class: 'lbl-sm', style: 'fill:var(--comp-ink)', text: 'comparison' }));
         }
-        q.setAttribute('opacity', seg(t, 6300, 6900));
-        q.setAttribute('y', ground - end(F[0]) - 52);
       };
       el.append(E('div', { class: 'legend', html: '<span style="--c:var(--recip)">award</span><span style="--c:var(--comp)">no award</span>' }), wrap(svg));
       return runAnim(o.animate, 7000, frame);
@@ -8379,7 +8399,7 @@ window.LIB.DATA = {
 
     <!-- Hungarian chart labels; does nothing unless <html lang="hu"> -->
 
-    <script>/* Hungarian labels for the deck's charts (v0.12, D222).
+    <script>/* Hungarian labels for the deck's charts (D222; terms follow gabors-data-analysis.com/dictionary-hun, D224).
  *
  * Runs only when the page language is Hungarian (<html lang="hu">, set by index-hu.qmd). The chart code
  * stays in English; this script rewrites the text the charts draw. Each text node inside a .stage is
@@ -8397,23 +8417,23 @@ window.LIB.DATA = {
     'All industries, all firms': 'Minden ágazat, minden cég',
     'All industries, {0}–{1} employees': 'Minden ágazat, {0}–{1} fő',
     'All non-recipients of g as comparison firms': 'A g év összes nem nyertese kontrollcég',
-    'Applied and lost, no conditioning': 'Vesztes pályázók, kondicionálás nélkül',
+    'Applied and lost, no conditioning': 'Vesztes pályázók, feltétel nélkül',
     'Award': 'Támogatási',
     'Awards of {0}–{1}': '{0}–{1}. évi támogatások',
     'Base year g{0}': 'Bázisév: g{0}',
     'Bounds': 'Korlátok',
-    'Cells only, no covariates': 'Csak cellák, kontrollváltozók nélkül',
+    'Cells only, no covariates': 'Csak cellák, kovariánsok nélkül',
     'Comparison firm with an award in g{0}: used up to g{1}': 'Kontrollcég, támogatás g{0}-ben: g{1}-ig használjuk',
     'Comparison firm: no award from g to g{0}': 'Kontrollcég: nincs támogatás g és g{0} között',
     'Comparison firms never receive another award': 'A kontrollcégek később sem nyernek',
     'DiD at the median {0}': 'DiD a mediánnál: {0}',
-    'DiD, log points': 'DiD, logpont',
-    'DiD: recipients minus comparison firms (bootstrap s.e.)': 'DiD: nyertesek mínusz kontrollcégek (bootstrap s.h.)',
+    'DiD, log points': 'DiD, log pont',
+    'DiD: recipients minus comparison firms (bootstrap s.e.)': 'DiD: nyertesek mínusz kontrollcégek (bootstrap SE)',
     "Doubly robust (Callaway–Sant'Anna)": "Kétszeresen robusztus (Callaway–Sant'Anna)",
     'Employment': 'Létszám',
     'Ft': 'Ft',
     'Growth-tercile cells': 'Cellák növekedési harmadok szerint',
-    'Imputation (Borusyak et al.)': 'Imputáció (Borusyak és mtsai)',
+    'Imputation (Borusyak et al.)': 'Imputálás (Borusyak és mtsai)',
     'Lee bounds for survival': 'Lee-korlátok a túlélésre',
     'Linear pre-award trend continued (M = {0})': 'Folytatódó előtrend (M = {0})',
     'Low technology': 'Alacsony technológia',
@@ -8421,7 +8441,7 @@ window.LIB.DATA = {
     'Mean levels, exit as zero (Poisson)': 'Átlagos szintek, kilépés nullaként (Poisson)',
     'Medium-high, high technology': 'Közepesen magas és magas technológia',
     'Medium-low technology': 'Közepesen alacsony technológia',
-    'No conditioning on later awards, either side': 'Nincs kondicionálás a későbbi támogatásokra',
+    'No conditioning on later awards, either side': 'Nincs feltétel a későbbi támogatásokra',
     'Other comparison firms, base year or estimand': 'Más kontrollcégek, bázisév vagy célparaméter',
     'Preferred model': 'Fő modell',
     'Recipient with its next award in g{0}: used up to g{1}': 'Nyertes, következő támogatás g{0}-ben: g{1}-ig használjuk',
@@ -8434,11 +8454,11 @@ window.LIB.DATA = {
     'TFP index': 'TFP-index',
     'Tangible assets': 'Tárgyi eszközök',
     'Technology': 'Technológiai',
-    'Without the growth covariate': 'A növekedési kontrollváltozó nélkül',
+    'Without the growth covariate': 'A növekedési kovariáns nélkül',
     'against firms that applied and lost': 'a vesztes pályázókhoz képest',
     'an award': 'támogatás',
     'applied and lost': 'vesztes pályázó',
-    'applied and lost minus did not apply (s.e.)': 'vesztes pályázók mínusz nem pályázók (s.h.)',
+    'applied and lost minus did not apply (s.e.)': 'vesztes pályázók mínusz nem pályázók (SE)',
     'award': 'támogatás',
     'award year': 'támogatási év',
     'base': 'bázis-',
@@ -8447,13 +8467,13 @@ window.LIB.DATA = {
     'cell {0} · {1} · food · {2}–{3} · first award': '{0}. cella · {1} · élelmiszer · {2}–{3} fő · első támogatás',
     'cell {0} · {1} · machinery · {2}–{3} · second award': '{0}. cella · {1} · gépgyártás · {2}–{3} fő · második támogatás',
     'cell {0} · {1} · metals · {2}–{3} · first award': '{0}. cella · {1} · fémipar · {2}–{3} fő · első támogatás',
-    'change in logs, year {0} to {1}': 'logváltozás, {0}. évtől {1}. évig',
+    'change in logs, year {0} to {1}': 'log változás, {0}. évtől {1}. évig',
     'cohort': 'kohorsz',
     'comparison': 'kontroll',
     'comparison firms': 'kontrollcégek',
-    'covariates X at g{0}: size, TFP, growth, …': 'X kontrollváltozók g{0}-ben: méret, TFP, növekedés, …',
+    'covariates X at g{0}: size, TFP, growth, …': 'X kovariánsok g{0}-ben: méret, TFP, növekedés, …',
     'did not apply': 'nem pályázott',
-    'dot height: change in logs,': 'pont magassága: logváltozás,',
+    'dot height: change in logs,': 'pont magassága: log változás,',
     'dotted: DiD': 'pontozott: DiD',
     'dotted: gap (DiD)': 'pontozott: különbség (DiD)',
     'each dot: one firm in award year g': 'minden pont egy cég a g támogatási évben',
@@ -8464,9 +8484,9 @@ window.LIB.DATA = {
     'first award': 'első támogatás',
     'gap (DiD)': 'különbség (DiD)',
     'gap (DiD) against all non-recipients, same events': 'különbség (DiD) minden nem nyerteshez képest, ugyanazok az események',
-    'gap (DiD) in log points, three years after the award': 'különbség (DiD) logpontban, három évvel a támogatás után',
+    'gap (DiD) in log points, three years after the award': 'különbség (DiD) log pontban, három évvel a támogatás után',
     'gap (DiD) {0}': 'különbség (DiD): {0}',
-    'gap (DiD), log points': 'különbség (DiD), logpont',
+    'gap (DiD), log points': 'különbség (DiD), log pont',
     'gap (DiD): recipients minus comparison firms': 'különbség (DiD): nyertesek mínusz kontrollcégek',
     'gap₁': 'különbség₁',
     'gap₁ · {0} recipients': 'különbség₁ · {0} nyertes',
@@ -8475,25 +8495,24 @@ window.LIB.DATA = {
     'gap₃': 'különbség₃',
     'gap₃ · {0} recipients': 'különbség₃ · {0} nyertes',
     'g{0} to g+h': 'g{0}-től g+h-ig',
-    'illustration · change in logs from year {0}': 'illusztráció · logváltozás a {0}. évhez képest',
+    'illustration · change in logs from year {0}': 'illusztráció · log változás a {0}. évhez képest',
     'illustration · height of a factory: sales': 'illusztráció · a gyár magassága: árbevétel',
     'intensity': 'intenzitás',
-    'log points, three years after the award': 'logpont, három évvel a támogatás után',
+    'log points, three years after the award': 'log pont, három évvel a támogatás után',
     'mean': 'átlag',
     'mean DiD {0} ({1})': 'átlagos DiD: {0} ({1})',
-    'mean change in logs from year {0}': 'átlagos logváltozás a {0}. évhez képest',
+    'mean change in logs from year {0}': 'átlagos log változás a {0}. évhez képest',
     'median': 'medián',
     'no award': 'nincs támogatás',
     'not used': 'nem használjuk',
-    'percentile of the change in logs, year {0} to {1}': 'a logváltozás percentilise, {0}. évtől {1}. évig',
+    'percentile of the change in logs, year {0} to {1}': 'a log változás percentilise, {0}. évtől {1}. évig',
     'percentile of the change, year {0} to {1}': 'a változás percentilise, {0}. évtől {1}. évig',
     'preferred': 'fő becslés',
     'preferred {0}': 'fő becslés: {0}',
-    'productivity?': 'termelékenység?',
-    'pseudo-award, non-recipients only': 'áltámogatás, csak nem nyertesek',
+    'pseudo-award, non-recipients only': 'pszeudo-támogatás, csak nem nyertesek',
     'range of the five estimates': 'az öt becslés tartománya',
     'recipients': 'nyertesek',
-    'recipients minus applied and lost (s.e.)': 'nyertesek mínusz vesztes pályázók (s.h.)',
+    'recipients minus applied and lost (s.e.)': 'nyertesek mínusz vesztes pályázók (SE)',
     'recipients minus comparison firms, {0}% interval': 'nyertesek mínusz kontrollcégek, {0}%-os intervallum',
     'robust set, linear trend continued (M = {0})': 'robusztus halmaz, a trend egyenesen folytatódik (M = {0})',
     'second': 'második',
@@ -8505,16 +8524,16 @@ window.LIB.DATA = {
     'three years after': 'három évvel később',
     'top {0}%': 'felső {0}%',
     'trend may bend by {0} a year': 'a trend évente {0}-et hajolhat',
-    'vertical axis: mean change in logs from the year before the award': 'függőleges tengely: átlagos logváltozás a támogatás előtti évhez képest',
+    'vertical axis: mean change in logs from the year before the award': 'függőleges tengely: átlagos log változás a támogatás előtti évhez képest',
     'year': 'év',
     'year before': 'előző év',
     'year g': 'g év',
     'years from the award year': 'évek a támogatási évtől',
     'years from the award year · base year {0}': 'évek a támogatási évtől · bázisév: {0}',
-    'years from the award year · model without the growth covariate': 'évek a támogatási évtől · modell a növekedési kontrollváltozó nélkül',
-    'years from the award year · no conditioning on later awards': 'évek a támogatási évtől · kondicionálás nélkül',
+    'years from the award year · model without the growth covariate': 'évek a támogatási évtől · modell a növekedési kovariáns nélkül',
+    'years from the award year · no conditioning on later awards': 'évek a támogatási évtől · feltétel nélkül',
     'years from the award year · outcome: change from year {0}': 'évek a támogatási évtől · kimenet: változás a {0}. évhez képest',
-    '{0} · Adjust for covariates at g{1}': '{0} · Kiigazítás a g{1} évi kontrollváltozókkal',
+    '{0} · Adjust for covariates at g{1}': '{0} · Kiigazítás a g{1} évi kovariánsokkal',
     '{0} · Average the cell gaps, weighted by recipients': '{0} · A cellák különbségeinek átlaga, nyertesszámmal súlyozva',
     '{0} · In each cell: change from g{1} to g+h, mean gap': '{0} · Minden cellában: változás g{1}-től g+h-ig, átlagos különbség',
     '{0} · Sort the firms of award year g into cells': '{0} · A g támogatási év cégei cellákba',
@@ -8574,26 +8593,47 @@ window.LIB.DATA = {
 </script>
 
     <!-- Ministry of Finance support statement, PM-KRTK contract point 6.5 (Hungarian or English text by page language, subsidies/pm-input/pm-disclaimer.txt). Added to the title slide, with a link to the other language. -->
+
     <script>
+
     document.addEventListener('DOMContentLoaded', () => {
+
       const t = document.getElementById('title-slide');
+
       if (!t) return;
+
       const p = document.createElement('p');
+
       p.className = 'statement';
+
       const hu = /^hu/.test(document.documentElement.lang || '');
+
       p.textContent = hu
-        ? 'Ez a tanulmány a Pénzügyminisztérium támogatásával készült. A tanulmányban kifejtett nézetek kizárólag a szerzők nézetei, és nem feltétlenül tükrözik a Pénzügyminisztérium álláspontját. Diák v0.13.'
-        : 'This study was supported by the Hungarian Ministry of Finance. The views expressed in this paper are solely those of the authors and do not necessarily reflect the views of the Hungarian Ministry of Finance. Slides v0.13.';
+
+        ? 'Ez a tanulmány a Pénzügyminisztérium támogatásával készült. A tanulmányban kifejtett nézetek kizárólag a szerzők nézetei, és nem feltétlenül tükrözik a Pénzügyminisztérium álláspontját. Diák v0.14.'
+
+        : 'This study was supported by the Hungarian Ministry of Finance. The views expressed in this paper are solely those of the authors and do not necessarily reflect the views of the Hungarian Ministry of Finance. Slides v0.14.';
+
       t.appendChild(p);
+
       // link to the other language: public site has en/ and hu/ folders, the repo has index.html and index-hu.html
+
       const a = document.createElement('a');
+
       a.className = 'langswitch';
+
       const site = /\/(en|hu)\/(index\.html)?$/.test(location.pathname);
+
       a.href = site ? (hu ? '../en/' : '../hu/') : (hu ? 'index.html' : 'index-hu.html');
+
       a.textContent = hu ? 'English version' : 'Magyar változat';
+
       t.appendChild(a);
+
     });
+
     </script>
+
     <script id="quarto-html-after-body" type="application/javascript">
       window.document.addEventListener("DOMContentLoaded", function (event) {
         const tabsets =  window.document.querySelectorAll(".panel-tabset-tabby")
