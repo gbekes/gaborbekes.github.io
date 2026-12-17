@@ -1219,6 +1219,40 @@ Muraközy Balázs
 </div>
 <p><span class="more"><a href="#/x-data">Az adatok részletei</a> · <a href="#/x-tfp">A TFP három mérőszáma</a></span></p>
 </section>
+<section id="who" class="slide level2 center">
+<h2>Ki kap támogatást?</h2>
+<div class="split even cols">
+<div class="pts sm">
+<p><span class="colhead">Mi jelzi előre a támogatást?</span></p>
+<ul>
+<li>Évente a cégek 11%-a nyer; hatások százalékpontban.</li>
+<li><strong>Méret</strong>: négyszeres árbevétel: +4,5.</li>
+<li><strong>Előzmények</strong>: korábbi támogatás: +13,7.</li>
+<li><strong>Több ráfordítás adott árbevétel mellett</strong>: TFP-index +1 szórás: −2,2.</li>
+<li><strong>Friss növekedés</strong>: árbevétel-növekedés +1 szórás: +1,3.</li>
+<li><strong>Külföldi tulajdon</strong>: −8,6.</li>
+</ul>
+</div>
+<div class="pts sm">
+<p><span class="colhead">Sorozatos pályázók</span></p>
+<ul>
+<li>A GINOP-pályázatok 54%-a nyer.</li>
+<li>GINOP-nyerés a következő három évben:
+<ul>
+<li>nyertes év után: 20%</li>
+<li>csak vesztes év után: 18%</li>
+</ul></li>
+<li>Újabb támogatás három éven belül:
+<ul>
+<li>az első nyertesek 41%-a</li>
+<li>a hasonló cégek 13%-a</li>
+</ul></li>
+</ul>
+</div>
+</div>
+<p><span class="source">Megjegyzés: balra lineáris valószínűségi modell: legalább 1 millió Ft-os GINOP/GOP+ támogatás a <em>t</em> évben a <em>t</em>−1 évi jellemzőkön, kétjegyű ágazat × év fix hatásokkal; 10–249 fős feldolgozóipari cégek, 2010–2022, 80 246 cég-év. Egy szórás: log árbevételben 1,40, a <em>t</em>−3 és <em>t</em>−1 közti árbevétel-növekedésben 0,65. Jobbra: Országos Támogatás-ellenőrzési Rendszer (MÁK OTR), GINOP-pályázatok 2016–2022; utolsó sor: 2012–2020-as első támogatások a becslési mintában.</span></p>
+<p><span class="more"><a href="#/repeat">További támogatások</a> · <a href="#/challenges">A modellnek öt dolgot kell megoldania</a></span></p>
+</section>
 <section id="treatment" class="slide level2 center">
 <h2>A célparaméter: a cég következő támogatásának hatása</h2>
 <div class="eq"><i>ATT</i>(<i>h</i>) = <i>E</i> [ <i>Y</i><sub><i>i</i>, <i>g</i>+<i>h</i></sub>(1) − <i>Y</i><sub><i>i</i>, <i>g</i>+<i>h</i></sub>(0)  |  <i>D</i><sub><i>ig</i></sub> = 1,  <i>g′</i>(<i>i</i>) &gt; <i>g</i>+<i>h</i>,  működik <i>g</i>+<i>h</i>-ban ],    <i>h</i> = 0, …, 3</div>
@@ -1352,12 +1386,12 @@ Muraközy Balázs
 <p><span class="source">Megjegyzés: a kontrollcégek a nyertesek celláira súlyozva és a kovariánsokkal kiigazítva (fő modell). Forrás: támogatási adatbázis és KRTK cégpanel. Feldolgozóipar, 10–249 fő, 2012–2022-es támogatási évek; három évvel később 2 730 esemény és 28 177 kontrollcég–kohorsz pár.</span></p>
 </section>
 <section id="tail" class="slide level2 center">
-<h2>A növekedési ütemek eloszlása nyertesekre és kontrollokra: a zsugorodó kontrollcégek lehúzzák az ATT-t</h2>
+<h2>A növekedési ütemek eloszlása: a kontrollcégek között több a gyorsan zsugorodó</h2>
 <div class="split">
 <div class="pts sm">
 <ul>
 <li>A log létszám változása <em>g</em>−1-től <em>g</em>+3-ig, percentilisenként.</li>
-<li>A becslések az egész eloszláson pozitívak, de a gyorsan zsugorodó kontrollcégek hajtják őket.</li>
+<li>A DiD minden percentilisnél pozitív, az alsó szélen a legnagyobb.</li>
 <li>Átlagos DiD-becslés: 0,22.</li>
 <li>0,5 log pontnál (39%) többet veszít:
 <ul>
@@ -1387,7 +1421,7 @@ Muraközy Balázs
 <li>DiD az átlagnál: 0,23</li>
 <li>DiD a mediánnál: 0,10 (0,01)</li>
 </ul></li>
-<li>A kontrollcégeknél több a nagy esés.</li>
+<li>Az átlag tartalmazza az alsó szélt, ahol a kontrollcégek sokkal gyakrabban zsugorodnak gyorsan.</li>
 </ul>
 </div>
 <div class="stage" data-chart="tailpaths" data-animate data-replay></div>
@@ -1609,7 +1643,8 @@ Muraközy Balázs
 <li><strong>Viselkedés</strong>
 <ul>
 <li>a cégek nem hatékony projektek felé fordulnak</li>
-<li>a nyerés javítja a későbbi esélyeket: útfüggőség, sorozatnyertesek</li>
+<li>sorozatos pályázók: a nyerés alig változtat egy későbbi nyerésen (20% és 18%)</li>
+<li>a fix költség a pályázásban van, nem a projekt menedzselésében</li>
 <li>üzletelszívás vagy ágazati növekedés</li>
 </ul></li>
 </ul>
@@ -1617,24 +1652,21 @@ Muraközy Balázs
 </div>
 <p><span class="more"><a href="#/mech-tfp">Miért nincs mért termelékenységi nyereség?</a> · <a href="#/mech-gap">Miért nyílik méretkülönbség?</a></span></p>
 </section>
-<section id="policy" class="slide level2 center">
-<h2>Gazdaságpolitika</h2>
-<div class="claims">
-<ul>
-<li><strong>Nem sikertörténet</strong>, még ott sem, ahol a támogatásnak a legjobban kellene működnie.</li>
-<li><strong>A tömeges támogatás és a tőketámogatás</strong> most nem jó ötlet.</li>
-<li><strong>Nem szándékolt következmény:</strong> a cégek a támogatott projektek felé fordulnak.</li>
-</ul>
-</div>
-</section>
 <section id="close" class="slide level2 center">
-<h2>Összefoglalás</h2>
+<h2>Összefoglalás és gazdaságpolitika</h2>
 <div class="claims">
 <ul>
 <li><strong>A nyertesek nagyobbak lesznek.</strong> Tárgyi eszközök +0,40, létszám +0,20, árbevétel +0,23.</li>
 <li><strong>Nincs mért termelékenységi nyereség.</strong> Egy főre jutó árbevétel +0,01, TFP-index −0,05.</li>
 <li><strong>A méretkülönbség az alsó szélen a legnagyobb.</strong> Létszám: DiD az átlagnál 0,22, a mediánnál 0,11.</li>
-<li><strong>A méretbeli hatások egy része szelekció lehet.</strong> Későbbi támogatások és folytatódó előtrend.</li>
+<li><strong>A méretbeli hatások egy része szelekció lehet.</strong> Létszám: legfeljebb egynegyed a későbbi támogatásokból, egyharmad–fél a folytatódó előtrendből.</li>
+</ul>
+</div>
+<div class="pts sm">
+<p><span class="colhead">Gazdaságpolitika</span></p>
+<ul>
+<li>Az eredmények arra utalnak, hogy a tőketámogatás nem segíti a termelékeny cégek megjelenését, de árt a kimaradó cégeknek.</li>
+<li><strong>Nem szándékolt következmény:</strong> a cégek a támogatott projektek felé fordulnak.</li>
 </ul>
 </div>
 </section>
@@ -8610,9 +8642,9 @@ window.LIB.DATA = {
 
       p.textContent = hu
 
-        ? 'Ez a tanulmány a Pénzügyminisztérium támogatásával készült. A tanulmányban kifejtett nézetek kizárólag a szerzők nézetei, és nem feltétlenül tükrözik a Pénzügyminisztérium álláspontját. Diák v0.14.'
+        ? 'Ez a tanulmány a Pénzügyminisztérium támogatásával készült. A tanulmányban kifejtett nézetek kizárólag a szerzők nézetei, és nem feltétlenül tükrözik a Pénzügyminisztérium álláspontját. Diák v0.15.'
 
-        : 'This study was supported by the Hungarian Ministry of Finance. The views expressed in this paper are solely those of the authors and do not necessarily reflect the views of the Hungarian Ministry of Finance. Slides v0.14.';
+        : 'This study was supported by the Hungarian Ministry of Finance. The views expressed in this paper are solely those of the authors and do not necessarily reflect the views of the Hungarian Ministry of Finance. Slides v0.15.';
 
       t.appendChild(p);
 
