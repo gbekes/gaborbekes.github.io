@@ -47,6 +47,14 @@ hivatkoztak a munkára.*
 </div>
 {% endif %}
 
+{% if topic.talks.size > 0 %}
+<div class="pub-media policy-block">
+  <span class="pub-label">Talk &middot; Előadás</span>
+  {% for tk in topic.talks %}<p>{{ tk.title }}{% if tk.where %}, {{ tk.where }}{% endif %}.</p>
+  <p class="pub-links">{% for l in tk.links %}<a href="{{ l.url }}" class="btn btn--small"{% if l.url contains '.pdf' %} target="_blank" rel="noopener"{% endif %}>{{ l.label }}</a>{% endfor %}</p>{% endfor %}
+</div>
+{% endif %}
+
 {% if topic.cited_in.size > 0 %}
 <div class="pub-media policy-block policy-cited">
   <span class="pub-label">Cited in &middot; Hivatkozások</span>

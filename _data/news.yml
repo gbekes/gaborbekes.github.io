@@ -3,6 +3,10 @@
 # Fields: date (shown as-is), tag (Paper / Media / Talk / Course / Policy), text (markdown links OK)
 
 - date: "Dec 2026"
+  tag: "Talk"
+  text: "*Subsidies galore: What happens when direct firm subsidies abound. Evidence from EU grants to Hungary, 2010–2022* (with Dániel Barabás and Balázs Muraközy) at the MKE–CEU 2026 conference. Slides in [English](/talks/eu-grants-30min-2026-mke/en/) and [Hungarian](/talks/eu-grants-30min-2026-mke/hu/); more on the [policy page](/policy/#eu-grants)."
+
+- date: "Dec 2026"
   tag: "Paper"
   text: "*What Happens in Paris, Does Not Stay in Paris: Trade Fairs and Search and Matching Frictions* (with Mátyás Molnár and Claudia Steinwender) is revise and resubmit at the Journal of International Economics. [Latest version (PDF)](https://matyas-molnar.github.io/files/paris_exhibition.pdf)."
 

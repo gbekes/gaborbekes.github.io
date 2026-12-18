@@ -5,6 +5,7 @@
 #   coming, coming_hu     one line for work not yet out (e.g. "Working paper coming soon.")
 #   notes                 research notes, newest first (fields below)
 #   summaries             one-page executive summaries: label, url
+#   talks                 conference talks: title, where, links (label, url)
 #   cited_in              policy documents and press citing the work, newest first:
 #                         title (original language), title_en, issuer, date, where, note, url
 #
@@ -116,3 +117,15 @@
   summaries:
     - label: "Summary of a draft paper v0.3 (English, 3 pages, preliminary results)"
       url: "/assets/pdf/barabas-bekes-eu-grants-summary-en-v0.3-2026-11-30.pdf"
+  talks:
+    - title: "<em>Subsidies galore: What happens when direct firm subsidies abound. Evidence from EU grants to Hungary, 2010–2022</em> (with Dániel Barabás and Balázs Muraközy)"
+      where: "MKE–CEU 2026, annual conference of the Hungarian Economic Association, December 2026"
+      links:
+        - label: "Slides (English)"
+          url: "/talks/eu-grants-30min-2026-mke/en/"
+        - label: "PDF (English)"
+          url: "/talks/eu-grants-30min-2026-mke/en/bekes-barabas-murakozy-eu-grants-2026-12.pdf"
+        - label: "Diák (magyar)"
+          url: "/talks/eu-grants-30min-2026-mke/hu/"
+        - label: "PDF (magyar)"
+          url: "/talks/eu-grants-30min-2026-mke/hu/bekes-barabas-murakozy-eu-grants-2026-12-hu.pdf"
